@@ -1,0 +1,78 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/block.json",
+  "apiVersion": 3,
+  "name": "milepost/timeline-item",
+  "version": "1.0.0",
+  "title": "Timeline Item",
+  "category": "design",
+  "parent": [
+    "milepost/timeline"
+  ],
+  "icon": "marker",
+  "description": "A single item in the timeline.",
+  "keywords": [
+    "timeline",
+    "event",
+    "milestone"
+  ],
+  "textdomain": "milepost-timeline",
+  "attributes": {
+    "title": {
+      "type": "string",
+      "default": ""
+    },
+    "date": {
+      "type": "string",
+      "default": ""
+    },
+    "description": {
+      "type": "string",
+      "default": ""
+    },
+    "imageUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "imageAlt": {
+      "type": "string",
+      "default": ""
+    },
+    "imageId": {
+      "type": "number"
+    },
+    "linkUrl": {
+      "type": "string",
+      "default": ""
+    },
+    "linkText": {
+      "type": "string",
+      "default": ""
+    },
+    "icon": {
+      "type": "string",
+      "default": "map-marker"
+    },
+    "customEmoji": {
+      "type": "string",
+      "default": ""
+    },
+    "iconColor": {
+      "type": "string",
+      "default": "#ffffff"
+    },
+    "iconBackgroundColor": {
+      "type": "string",
+      "default": "#3858e9"
+    },
+    "cardBackgroundColor": {
+      "type": "string"
+    }
+  },
+  "supports": {
+    "html": false,
+    "reusable": false
+  },
+  "editorScript": "file:./index.js",
+  "editorStyle": "file:./index.css",
+  "style": "file:./style-index.css"
+}
