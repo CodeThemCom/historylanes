@@ -17,11 +17,23 @@
   "attributes": {
     "orientation": {
       "type": "string",
-      "default": "vertical"
+      "enum": [
+        "vertical",
+        "horizontal"
+      ]
+    },
+    "hoverEffect": {
+      "type": "string",
+      "enum": [
+        "none",
+        "lift",
+        "shadow",
+        "grow",
+        "outline"
+      ]
     },
     "lineColor": {
-      "type": "string",
-      "default": "#3858e9"
+      "type": "string"
     },
     "backgroundColor": {
       "type": "string"
@@ -29,7 +41,21 @@
     "itemSpacing": {
       "type": "number",
       "default": 40
+    },
+    "lanes": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "showLaneLabels": {
+      "type": "boolean",
+      "default": true
     }
+  },
+  "providesContext": {
+    "milepost/lanes": "lanes",
+    "milepost/showLaneLabels": "showLaneLabels"
   },
   "supports": {
     "align": [

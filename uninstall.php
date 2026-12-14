@@ -1,0 +1,13 @@
+<?php
+/**
+ * Remove Milepost's settings when the plugin is deleted.
+ * Timelines in post content are left untouched.
+ *
+ * @package milepost-timeline
+ */
+
+if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {
+	exit;
+}
+
+delete_option( 'milepost_settings' );

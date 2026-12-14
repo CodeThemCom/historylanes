@@ -57,17 +57,28 @@
       "default": ""
     },
     "iconColor": {
-      "type": "string",
-      "default": "#ffffff"
+      "type": "string"
     },
     "iconBackgroundColor": {
-      "type": "string",
-      "default": "#3858e9"
+      "type": "string"
     },
     "cardBackgroundColor": {
       "type": "string"
+    },
+    "lane": {
+      "type": "string"
+    },
+    "mergeIn": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
     }
   },
+  "usesContext": [
+    "milepost/lanes",
+    "milepost/showLaneLabels"
+  ],
   "supports": {
     "html": false,
     "reusable": false

@@ -1,6 +1,6 @@
 # Milepost – Vertical & Horizontal Timeline Block
 
-**Mark every milestone.** A free, lightweight timeline block for the WordPress block editor: vertical or horizontal layouts, per-item colors, 55 SVG icons and emoji markers.
+**Mark every milestone.** A free, lightweight timeline block for the WordPress block editor: vertical or horizontal layouts, per-item colors, 94 SVG icons and emoji markers.
 
 **Free forever.** No Pro version, no locked features, no upsells and no credit link on your site.
 
@@ -17,7 +17,7 @@ Requires WordPress 6.3+ and PHP 7.4+.
 
 - **Vertical or horizontal:** an alternating vertical layout, or a horizontally scrolling row of cards
 - **Per-item styling:** icon color, icon background and card background for each item
-- **55 built-in SVG icons**, or use any emoji as the marker
+- **94 built-in SVG icons**, or use any emoji as the marker
 - **Images and links** on every item
 - **Responsive:** single column on phones; horizontal timelines scroll
 - **Lightweight:** no jQuery, no icon fonts, no external requests, no tracking

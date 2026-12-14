@@ -1,0 +1,50 @@
+/* Settings → Milepost */
+
+.milepost-settings__intro {
+	max-width: 720px;
+}
+
+.milepost-settings__layout {
+	display: grid;
+	grid-template-columns: minmax(0, 1fr) 300px;
+	gap: 24px;
+	align-items: start;
+	margin-top: 16px;
+}
+
+.milepost-settings__sidebar {
+	display: flex;
+	flex-direction: column;
+	gap: 16px;
+}
+
+.milepost-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 4px;
+	padding: 16px 20px;
+}
+
+.milepost-card h2 {
+	margin: 0 0 8px;
+	font-size: 14px;
+}
+
+.milepost-card p,
+.milepost-card ul {
+	margin: 0 0 10px;
+}
+
+.milepost-card > :last-child {
+	margin-bottom: 0;
+}
+
+.milepost-card--brand {
+	border-top: 4px solid #3858e9;
+}
+
+@media (max-width: 960px) {
+	.milepost-settings__layout {
+		grid-template-columns: minmax(0, 1fr);
+	}
+}

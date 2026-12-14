@@ -2,7 +2,7 @@
 /**
  * Plugin Name:       Milepost Timeline
  * Plugin URI:        https://codethem.com/milepost-timeline
- * Description:       Mark every milestone. Beautiful vertical and horizontal timelines for the block editor with per-card colors, 55 built-in SVG icons, and emoji markers. Free forever.
+ * Description:       Mark every milestone. Beautiful vertical and horizontal timelines for the block editor with per-card colors, 94 built-in SVG icons, and emoji markers. Free forever.
  * Version:           1.0.0
  * Requires at least: 6.3
  * Requires PHP:      7.4
@@ -16,6 +16,13 @@
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
+
+define( 'MILEPOST_VERSION', '1.0.0' );
+define( 'MILEPOST_FILE', __FILE__ );
+
+require_once __DIR__ . '/includes/settings.php';
+require_once __DIR__ . '/includes/lanes.php';
+require_once __DIR__ . '/includes/patterns.php';
 
 /**
  * Register the Timeline and Timeline Item blocks
