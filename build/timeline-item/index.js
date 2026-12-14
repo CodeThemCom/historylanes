@@ -23,7 +23,7 @@ const external_wp_components_namespaceObject = window["wp"]["components"];
 ;// ./src/icons.js
 
 /**
- * Milepost icon set — SVG shapes from @wordpress/icons 21.1.0 (GPL-2.0-or-later).
+ * Milepost icon set: SVG shapes from @wordpress/icons 21.1.0 (GPL-2.0-or-later).
  * Copied into the plugin so saved block markup never changes when that package updates.
  * Generated file: keep keys stable, they are stored in post content.
  */

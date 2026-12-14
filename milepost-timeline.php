@@ -1,6 +1,6 @@
 <?php
 /**
- * Plugin Name:       Milepost Timeline
+ * Plugin Name:       Milepost - Vertical & Horizontal Timeline
  * Plugin URI:        https://codethem.com/milepost-timeline
  * Description:       Mark every milestone. Beautiful vertical and horizontal timelines for the block editor with per-card colors, 94 built-in SVG icons, and emoji markers. Free forever.
  * Version:           1.0.0

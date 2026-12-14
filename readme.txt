@@ -1,4 +1,4 @@
-=== Milepost – Vertical & Horizontal Timeline Block ===
+=== Milepost - Vertical & Horizontal Timeline ===
 Contributors: codethem
 Tags: timeline, timeline block, horizontal timeline, vertical timeline, roadmap
 Requires at least: 6.3
@@ -20,18 +20,18 @@ Real stories aren't a straight line. Companies open offices and acquire other co
 
 = Features =
 
-* **Lanes that branch and merge** – split the timeline into up to four lanes. A lane can branch off another lane and merge back into it, or start on its own and join later. Each lane has its own name and color, and each card shows which lane it belongs to.
-* **Ready-made examples** – three patterns to start from: a company history with an office and an acquisition, a couple's "Our story", and a product roadmap with parallel workstreams.
-* **Vertical or horizontal** – an alternating left/right vertical layout, or a horizontally scrolling row of cards. Switch with one setting.
-* **Per-item styling** – set the icon color, icon background and card background for each item individually, plus the line and background color for the whole timeline.
-* **Site-wide defaults** – set the default orientation, colors and card hover effect once in **Settings → Milepost**, or match your theme's accent color with one checkbox. Any timeline can still override them.
-* **Card hover effects** – lift, shadow, grow or outline. Keyboard users get the same cue, and movement turns off for visitors who prefer reduced motion.
-* **94 built-in SVG icons** – flags, trophies, rockets, stars, calendars, buildings, people, charts, money, devices and more. Prefer emoji? Type any emoji to use it as the marker instead.
-* **Images and links** – add an image from the Media Library and a "Read more" link to any item.
-* **Responsive** – vertical timelines collapse to a single column on phones; horizontal timelines scroll.
-* **Accessible lanes** – the lane lines are decoration; each card names its lane, and screen readers hear where lanes branch and merge.
-* **Lightweight** – no jQuery on your site, no frontend JavaScript, no icon fonts, no external requests. Icons are inline SVG, so they render for every visitor with no extra files to load.
-* **Native blocks** – built on Block API v3. No shortcodes, no widgets.
+* **Lanes that branch and merge**: split the timeline into up to four lanes. A lane can branch off another lane and merge back into it, or start on its own and join later. Each lane has its own name and color, and each card shows which lane it belongs to.
+* **Ready-made examples**: three patterns to start from, covering a company history with an office and an acquisition, a couple's "Our story", and a product roadmap with parallel workstreams.
+* **Vertical or horizontal**: an alternating left/right vertical layout, or a horizontally scrolling row of cards. Switch with one setting.
+* **Per-item styling**: set the icon color, icon background and card background for each item individually, plus the line and background color for the whole timeline.
+* **Site-wide defaults**: set the default orientation, colors and card hover effect once in **Settings → Milepost**, or match your theme's accent color with one checkbox. Any timeline can still override them.
+* **Card hover effects**: lift, shadow, grow or outline. Keyboard users get the same cue, and movement turns off for visitors who prefer reduced motion.
+* **94 built-in SVG icons**: flags, trophies, rockets, stars, calendars, buildings, people, charts, money, devices and more. Prefer emoji? Type any emoji to use it as the marker instead.
+* **Images and links**: add an image from the Media Library and a "Read more" link to any item.
+* **Responsive**: vertical timelines collapse to a single column on phones; horizontal timelines scroll.
+* **Accessible lanes**: the lane lines are decoration; each card names its lane, and screen readers hear where lanes branch and merge.
+* **Lightweight**: no jQuery on your site, no frontend JavaScript, no icon fonts, no external requests. Icons are inline SVG, so they render for every visitor with no extra files to load.
+* **Native blocks**: built on Block API v3. No shortcodes, no widgets.
 
 = Great for =
 
