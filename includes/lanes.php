@@ -37,11 +37,11 @@ function milepost_lanes_graph( array $lanes, array $items ) {
 		$id         = is_array( $item ) ? ( isset( $item['lane'] ) ? $item['lane'] : '' ) : $item;
 		$ids        = is_array( $item ) && isset( $item['mergeIn'] ) && is_array( $item['mergeIn'] ) ? $item['mergeIn'] : array();
 		$lane_of[]  = ( is_string( $id ) && '' !== $id && isset( $index[ $id ] ) ) ? $index[ $id ] : 0;
-		$merge_in[] = array_map( 'strval', $ids );
+		$merge_in[] = array_values( array_filter( $ids, 'is_string' ) );
 	}
 
-	$link = function ( $id, $self ) use ( $index ) {
-		return ( is_string( $id ) && '' !== $id && isset( $index[ $id ] ) && $index[ $id ] !== $self ) ? $index[ $id ] : null;
+	$link = function ( $id, $own ) use ( $index ) {
+		return ( is_string( $id ) && '' !== $id && isset( $index[ $id ] ) && $index[ $id ] !== $own ) ? $index[ $id ] : null;
 	};
 
 	$first = array_fill( 0, $count, -1 );
@@ -265,6 +265,21 @@ function milepost_lanes_label_html( array $row, array $lanes, $show_labels ) {
 }
 
 /**
+ * A random key, new on every request, that marks the lane data Milepost itself
+ * attached to an item. Post content can't know it, so an item can't bring its
+ * own `__milepostLanes` attribute and have it printed.
+ *
+ * @return string
+ */
+function milepost_lanes_token() {
+	static $token = null;
+	if ( null === $token ) {
+		$token = wp_generate_password( 32, false );
+	}
+	return $token;
+}
+
+/**
  * Before a lane timeline renders, give each of its items the rail and label of its row.
  *
  * @param array $parsed_block Parsed block.
@@ -301,6 +316,7 @@ function milepost_lanes_prepare( $parsed_block ) {
 			'rail'  => milepost_lanes_rail_html( $row, $lanes ),
 			'label' => milepost_lanes_label_html( $row, $lanes, $show_labels ),
 			'style' => sprintf( '--milepost-lane:%d;--milepost-lane-color:%s', $row['lane'], milepost_lane_color( $lanes, $row['lane'] ) ),
+			'token' => milepost_lanes_token(),
 		);
 	}
 
@@ -320,6 +336,13 @@ function milepost_lanes_render_item( $content, $block ) {
 		return $content;
 	}
 	$lanes = $block['attrs']['__milepostLanes'];
+
+	// Only use what milepost_lanes_prepare() attached during this request.
+	if ( ! isset( $lanes['token'], $lanes['rail'], $lanes['label'], $lanes['style'] )
+		|| ! is_string( $lanes['token'] ) || ! hash_equals( milepost_lanes_token(), $lanes['token'] )
+		|| ! is_string( $lanes['rail'] ) || ! is_string( $lanes['label'] ) || ! is_string( $lanes['style'] ) ) {
+		return $content;
+	}
 
 	if ( class_exists( 'WP_HTML_Tag_Processor' ) ) {
 		$tags = new WP_HTML_Tag_Processor( $content );

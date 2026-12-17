@@ -1,6 +1,6 @@
 <?php
 /**
- * Milepost global settings: Settings → Milepost.
+ * Milepost global settings: Settings → Milepost Timeline.
  *
  * Stores site-wide defaults in the `milepost_settings` option. A timeline or
  * item that leaves a setting empty in the block sidebar uses these defaults,
@@ -274,12 +274,12 @@ function milepost_register_settings() {
 add_action( 'admin_init', 'milepost_register_settings' );
 
 /**
- * Add Settings → Milepost.
+ * Add Settings → Milepost Timeline.
  */
 function milepost_add_settings_page() {
 	$hook = add_options_page(
-		__( 'Milepost Settings', 'milepost-timeline' ),
-		__( 'Milepost', 'milepost-timeline' ),
+		__( 'Milepost Timeline Settings', 'milepost-timeline' ),
+		__( 'Milepost Timeline', 'milepost-timeline' ),
 		'manage_options',
 		'milepost',
 		'milepost_render_settings_page'
@@ -366,7 +366,7 @@ function milepost_codethem_url( $path, $content ) {
 }
 
 /**
- * Render Settings → Milepost.
+ * Render Settings → Milepost Timeline.
  */
 function milepost_render_settings_page() {
 	if ( ! current_user_can( 'manage_options' ) ) {
@@ -378,7 +378,7 @@ function milepost_render_settings_page() {
 	$name     = MILEPOST_OPTION;
 	?>
 	<div class="wrap milepost-settings">
-		<h1><?php esc_html_e( 'Milepost Settings', 'milepost-timeline' ); ?></h1>
+		<h1><?php esc_html_e( 'Milepost Timeline Settings', 'milepost-timeline' ); ?></h1>
 		<p class="milepost-settings__intro">
 			<?php esc_html_e( 'Site-wide defaults for your timelines. Any timeline or item can still override them in the block sidebar. Timelines that don\'t override a setting follow these defaults, including ones you have already published.', 'milepost-timeline' ); ?>
 		</p>

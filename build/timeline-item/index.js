@@ -2,7 +2,7 @@
 /******/ 	"use strict";
 /******/ 	var __webpack_modules__ = ({
 
-/***/ 928
+/***/ 404
 () {
 
 
@@ -832,9 +832,37 @@ function MilepostIcon({
     focusable: "false"
   }, icon.shape);
 }
+;// ./src/timeline-item/link.mjs
+/**
+ * Link URLs a timeline item may output. Anything with another scheme
+ * (javascript:, data:, vbscript:, ...) is dropped, so no link is rendered.
+ */
+const SAFE_PROTOCOLS = ['http', 'https', 'mailto', 'tel'];
+
+/**
+ * The URL unchanged when it is safe to put in href, else ''.
+ * Relative, root-relative, protocol-relative and #anchor URLs are safe.
+ *
+ * @param {*} url Link URL attribute.
+ * @return {string} The URL, or '' when it must not be linked.
+ */
+function safeLinkUrl(url) {
+  if (typeof url !== 'string') {
+    return '';
+  }
+  // Browsers ignore control characters and spaces around and inside a scheme
+  // ("java\tscript:"), so look at the URL without them.
+  // eslint-disable-next-line no-control-regex
+  const compact = url.replace(/[\u0000- \u007f]/g, '');
+  const scheme = /^([a-z][a-z0-9+.-]*):/i.exec(compact);
+  if (!scheme) {
+    return url;
+  }
+  return SAFE_PROTOCOLS.includes(scheme[1].toLowerCase()) ? url : '';
+}
 ;// ./src/settings.js
 /**
- * Global defaults from Settings → Milepost, printed by PHP as window.milepostSettings.
+ * Global defaults from Settings → Milepost Timeline, printed by PHP as window.milepostSettings.
  * Blocks that leave a setting empty use these in the editor preview; on the
  * frontend PHP applies the same defaults.
  */
@@ -1092,6 +1120,7 @@ function LaneLabel({
 
 
 
+
 /**
  * This item's row in its timeline's lanes graph, or null when the timeline has no lanes.
  */
@@ -1296,7 +1325,8 @@ function Edit({
       linkUrl: value
     }),
     placeholder: (0,external_wp_i18n_namespaceObject.__)('https://...', 'milepost-timeline'),
-    type: "url"
+    type: "url",
+    help: linkUrl && !safeLinkUrl(linkUrl) ? (0,external_wp_i18n_namespaceObject.__)('This link is not shown: use an http, https, mailto or tel link.', 'milepost-timeline') : undefined
   }), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.TextControl, {
     label: (0,external_wp_i18n_namespaceObject.__)('Link Text', 'milepost-timeline'),
     value: linkText,
@@ -1364,7 +1394,7 @@ function Edit({
     className: "milepost-defaults-hint"
   }, (0,external_wp_i18n_namespaceObject.__)('Clear a color to use the site-wide default.', 'milepost-timeline'), ' ', SETTINGS.settingsUrl && (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ExternalLink, {
     href: SETTINGS.settingsUrl
-  }, (0,external_wp_i18n_namespaceObject.__)('Settings → Milepost', 'milepost-timeline'))))), (0,external_React_namespaceObject.createElement)("div", {
+  }, (0,external_wp_i18n_namespaceObject.__)('Settings → Milepost Timeline', 'milepost-timeline'))))), (0,external_React_namespaceObject.createElement)("div", {
     ...blockProps
   }, laneRow && (0,external_React_namespaceObject.createElement)(Rail, {
     row: laneRow.row,
@@ -1392,15 +1422,16 @@ function Edit({
     alt: imageAlt || ''
   })), description && (0,external_React_namespaceObject.createElement)("div", {
     className: "milepost-item-description"
-  }, description), linkUrl && linkText && (0,external_React_namespaceObject.createElement)("div", {
+  }, description), safeLinkUrl(linkUrl) && linkText && (0,external_React_namespaceObject.createElement)("div", {
     className: "milepost-item-link"
   }, (0,external_React_namespaceObject.createElement)("a", {
-    href: linkUrl,
+    href: safeLinkUrl(linkUrl),
     target: "_blank",
     rel: "noopener noreferrer"
   }, linkText)))));
 }
 ;// ./src/timeline-item/save.js
+
 
 
 
@@ -1449,10 +1480,10 @@ function save({
     alt: imageAlt || ''
   })), description && (0,external_React_namespaceObject.createElement)("div", {
     className: "milepost-item-description"
-  }, description), linkUrl && linkText && (0,external_React_namespaceObject.createElement)("div", {
+  }, description), safeLinkUrl(linkUrl) && linkText && (0,external_React_namespaceObject.createElement)("div", {
     className: "milepost-item-link"
   }, (0,external_React_namespaceObject.createElement)("a", {
-    href: linkUrl,
+    href: safeLinkUrl(linkUrl),
     target: "_blank",
     rel: "noopener noreferrer"
   }, linkText))));
@@ -1465,7 +1496,7 @@ function save({
 /**
  * v1 (before global settings): icon colours always saved, with defaults of
  * #ffffff and #3858e9. Migration drops those defaults so the item follows
- * Settings → Milepost. Colours picked by hand are kept.
+ * Settings → Milepost Timeline. Colours picked by hand are kept.
  */
 const OLD_DEFAULTS = {
   iconColor: '#ffffff',
@@ -1731,7 +1762,7 @@ const block_namespaceObject = /*#__PURE__*/JSON.parse('{"$schema":"https://schem
 /******/ 	// startup
 /******/ 	// Load entry module and return exports
 /******/ 	// This entry module depends on other loaded chunks and execution need to be delayed
-/******/ 	let __webpack_exports__ = __webpack_require__.O(undefined, [303], () => (__webpack_require__(928)))
+/******/ 	let __webpack_exports__ = __webpack_require__.O(undefined, [303], () => (__webpack_require__(404)))
 /******/ 	__webpack_exports__ = __webpack_require__.O(__webpack_exports__);
 /******/ 	
 /******/ })()

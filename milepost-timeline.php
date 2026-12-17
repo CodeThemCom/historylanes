@@ -11,6 +11,8 @@
  * License:           GPL-2.0-or-later
  * License URI:       https://www.gnu.org/licenses/gpl-2.0.html
  * Text Domain:       milepost-timeline
+ *
+ * @package milepost-timeline
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -21,17 +23,18 @@ define( 'MILEPOST_VERSION', '1.0.0' );
 define( 'MILEPOST_FILE', __FILE__ );
 
 require_once __DIR__ . '/includes/settings.php';
+require_once __DIR__ . '/includes/kses.php';
 require_once __DIR__ . '/includes/lanes.php';
 require_once __DIR__ . '/includes/patterns.php';
 
 /**
- * Register the Timeline and Timeline Item blocks
+ * Register the Timeline and Timeline Item blocks.
  */
 function milepost_timeline_register() {
-	// Register Timeline parent block
+	// Register Timeline parent block.
 	register_block_type( __DIR__ . '/build/timeline' );
 
-	// Register Timeline Item child block
+	// Register Timeline Item child block.
 	register_block_type( __DIR__ . '/build/timeline-item' );
 }
 add_action( 'init', 'milepost_timeline_register' );

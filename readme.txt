@@ -24,7 +24,7 @@ Real stories aren't a straight line. Companies open offices and acquire other co
 * **Ready-made examples**: three patterns to start from, covering a company history with an office and an acquisition, a couple's "Our story", and a product roadmap with parallel workstreams.
 * **Vertical or horizontal**: an alternating left/right vertical layout, or a horizontally scrolling row of cards. Switch with one setting.
 * **Per-item styling**: set the icon color, icon background and card background for each item individually, plus the line and background color for the whole timeline.
-* **Site-wide defaults**: set the default orientation, colors and card hover effect once in **Settings → Milepost**, or match your theme's accent color with one checkbox. Any timeline can still override them.
+* **Site-wide defaults**: set the default orientation, colors and card hover effect once in **Settings → Milepost Timeline**, or match your theme's accent color with one checkbox. Any timeline can still override them.
 * **Card hover effects**: lift, shadow, grow or outline. Keyboard users get the same cue, and movement turns off for visitors who prefer reduced motion.
 * **94 built-in SVG icons**: flags, trophies, rockets, stars, calendars, buildings, people, charts, money, devices and more. Prefer emoji? Type any emoji to use it as the marker instead.
 * **Images and links**: add an image from the Media Library and a "Read more" link to any item.
@@ -82,11 +82,11 @@ No. Milepost works in the standard WordPress block editor. It does not need Elem
 
 = Does it work with my theme? =
 
-Milepost works with any theme that supports the block editor, including block (FSE) themes and classic themes. To match your theme's colors, turn on **Use my theme's accent color** in **Settings → Milepost**.
+Milepost works with any theme that supports the block editor, including block (FSE) themes and classic themes. To match your theme's colors, turn on **Use my theme's accent color** in **Settings → Milepost Timeline**.
 
 = Can I change the look of all my timelines at once? =
 
-Yes. **Settings → Milepost** sets the default orientation, colors and hover effect. Every timeline that doesn't set its own value follows these defaults, including timelines you have already published.
+Yes. **Settings → Milepost Timeline** sets the default orientation, colors and hover effect. Every timeline that doesn't set its own value follows these defaults, including timelines you have already published.
 
 = How do lanes work? =
 
@@ -122,7 +122,7 @@ Please use the plugin's support forum on WordPress.org.
 4. A horizontal timeline on the frontend.
 5. The icon picker and color settings.
 6. Lanes and the responsive layout on a phone.
-7. Site-wide defaults in Settings → Milepost.
+7. Site-wide defaults in Settings → Milepost Timeline.
 
 == Changelog ==
 
@@ -133,7 +133,7 @@ Please use the plugin's support forum on WordPress.org.
 * Per-item colors, 94 built-in SVG icons and emoji markers.
 * Images and links on each item.
 * Responsive layout.
-* Site-wide defaults in Settings → Milepost: orientation, colors, theme accent color and card hover effect.
+* Site-wide defaults in Settings → Milepost Timeline: orientation, colors, theme accent color and card hover effect.
 
 == Upgrade Notice ==
 

@@ -18,7 +18,7 @@ const external_wp_blockEditor_namespaceObject = window["wp"]["blockEditor"];
 const external_wp_components_namespaceObject = window["wp"]["components"];
 ;// ./src/settings.js
 /**
- * Global defaults from Settings → Milepost, printed by PHP as window.milepostSettings.
+ * Global defaults from Settings → Milepost Timeline, printed by PHP as window.milepostSettings.
  * Blocks that leave a setting empty use these in the editor preview; on the
  * frontend PHP applies the same defaults.
  */
@@ -554,7 +554,7 @@ function LanesPanel({
 const ALLOWED_BLOCKS = ['milepost/timeline-item'];
 const TEMPLATE = [['milepost/timeline-item', {}], ['milepost/timeline-item', {}]];
 
-/* translators: %s: the default value from Settings → Milepost, e.g. "Vertical" */
+/* translators: %s: the default value from Settings → Milepost Timeline, e.g. "Vertical" */
 const defaultLabel = label => (0,external_wp_i18n_namespaceObject.sprintf)((0,external_wp_i18n_namespaceObject.__)('Default (%s)', 'milepost-timeline'), label);
 const toOptions = (choices, defaultValue) => [{
   label: defaultLabel(choices[defaultValue] || defaultValue),
@@ -647,7 +647,7 @@ function Edit({
     className: "milepost-defaults-hint"
   }, (0,external_wp_i18n_namespaceObject.__)('Clear a color to use the site-wide default.', 'milepost-timeline'), ' ', SETTINGS.settingsUrl && (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ExternalLink, {
     href: SETTINGS.settingsUrl
-  }, (0,external_wp_i18n_namespaceObject.__)('Settings → Milepost', 'milepost-timeline'))))), (0,external_React_namespaceObject.createElement)("div", {
+  }, (0,external_wp_i18n_namespaceObject.__)('Settings → Milepost Timeline', 'milepost-timeline'))))), (0,external_React_namespaceObject.createElement)("div", {
     ...blockProps
   }, (0,external_React_namespaceObject.createElement)(external_wp_blockEditor_namespaceObject.InnerBlocks, {
     allowedBlocks: ALLOWED_BLOCKS,
@@ -664,7 +664,7 @@ function Edit({
  * with defaults of "vertical" and #3858e9.
  *
  * Migration keeps the orientation as saved, so no existing timeline changes
- * layout, but drops the default line colour so it follows Settings → Milepost.
+ * layout, but drops the default line colour so it follows Settings → Milepost Timeline.
  */
 const v1 = {
   attributes: {
