@@ -1,8 +1,8 @@
 <?php
 /**
- * Milepost block patterns: examples of branching lanes, in a "Milepost" category.
+ * Historylanes block patterns: examples of branching lanes, in a "Historylanes" category.
  *
- * @package milepost-timeline
+ * @package historylanes
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -12,24 +12,24 @@ if ( ! defined( 'ABSPATH' ) ) {
 /**
  * Register the pattern category and the patterns in patterns/.
  */
-function milepost_register_patterns() {
+function historylanes_register_patterns() {
 	if ( ! function_exists( 'register_block_pattern' ) ) {
 		return;
 	}
 
 	register_block_pattern_category(
-		'milepost',
+		'historylanes',
 		array(
-			'label'       => __( 'Milepost timelines', 'milepost-timeline' ),
-			'description' => __( 'Timelines whose lanes branch and merge.', 'milepost-timeline' ),
+			'label'       => __( 'Historylanes timelines', 'historylanes' ),
+			'description' => __( 'Timelines whose lanes branch and merge.', 'historylanes' ),
 		)
 	);
 
 	foreach ( array( 'company-history', 'our-story', 'product-roadmap' ) as $slug ) {
 		$pattern = require dirname( __DIR__ ) . '/patterns/' . $slug . '.php';
 		if ( is_array( $pattern ) ) {
-			register_block_pattern( 'milepost/' . $slug, $pattern );
+			register_block_pattern( 'historylanes/' . $slug, $pattern );
 		}
 	}
 }
-add_action( 'init', 'milepost_register_patterns' );
+add_action( 'init', 'historylanes_register_patterns' );

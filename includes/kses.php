@@ -10,7 +10,7 @@
  * load a URL or run script (no href, on* handlers, style, <use>, <a>,
  * <animate>, <foreignObject> or <script>).
  *
- * @package milepost-timeline
+ * @package historylanes
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
@@ -18,12 +18,12 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * SVG tags and attributes used by Milepost icons. kses compares attribute
+ * SVG tags and attributes used by Historylanes icons. kses compares attribute
  * names in lower case, so viewBox is listed as viewbox.
  *
  * @return array<string, array<string, bool>>
  */
-function milepost_kses_icon_tags() {
+function historylanes_kses_icon_tags() {
 	$paint = array(
 		'fill'            => true,
 		'stroke'          => true,
@@ -62,16 +62,16 @@ function milepost_kses_icon_tags() {
  * @param string|array                             $context kses context.
  * @return array<string, array<string, mixed>|bool>
  */
-function milepost_kses_allow_icons( $tags, $context ) {
+function historylanes_kses_allow_icons( $tags, $context ) {
 	if ( 'post' !== $context || ! is_array( $tags ) ) {
 		return $tags;
 	}
 
-	foreach ( milepost_kses_icon_tags() as $tag => $attributes ) {
+	foreach ( historylanes_kses_icon_tags() as $tag => $attributes ) {
 		$existing     = isset( $tags[ $tag ] ) && is_array( $tags[ $tag ] ) ? $tags[ $tag ] : array();
 		$tags[ $tag ] = array_merge( $attributes, $existing );
 	}
 
 	return $tags;
 }
-add_filter( 'wp_kses_allowed_html', 'milepost_kses_allow_icons', 10, 2 );
+add_filter( 'wp_kses_allowed_html', 'historylanes_kses_allow_icons', 10, 2 );

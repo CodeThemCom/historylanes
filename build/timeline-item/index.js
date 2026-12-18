@@ -23,7 +23,7 @@ const external_wp_components_namespaceObject = window["wp"]["components"];
 ;// ./src/icons.js
 
 /**
- * Milepost icon set: SVG shapes from @wordpress/icons 21.1.0 (GPL-2.0-or-later).
+ * Historylanes icon set: SVG shapes from @wordpress/icons 21.1.0 (GPL-2.0-or-later).
  * Copied into the plugin so saved block markup never changes when that package updates.
  * Generated file: keep keys stable, they are stored in post content.
  */
@@ -31,7 +31,7 @@ const external_wp_components_namespaceObject = window["wp"]["components"];
 const DEFAULT_ICON = 'map-marker';
 const ICONS = {
   'map-marker': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Map marker', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Map marker', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M6.75 10.37C6.75 7.4705 9.10051 5.12 12 5.12C14.8995 5.12 17.25 7.4705 17.25 10.37C17.25 13.2695 14 17 12 19.25C10 17 6.75 13.2695 6.75 10.37Z"
     }), (0,external_React_namespaceObject.createElement)("path", {
@@ -41,33 +41,33 @@ const ICONS = {
     }))
   },
   'pin': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Pin', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Pin', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M5.75 18.25L10 14M13.5355 17.5355L6.46448 10.4645C7.731 9.19794 9.50794 8.75292 11.1332 9.12941L14.25 5.25L18.75 9.75L14.8706 12.8669C15.2471 14.4921 14.8021 16.269 13.5355 17.5355Z"
     }))
   },
   'star-filled': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Star', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Star', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M12 5.71576L13.6106 8.97924C13.7563 9.27438 14.0379 9.47895 14.3636 9.52628L17.965 10.0496L15.359 12.5899C15.1233 12.8196 15.0157 13.1506 15.0714 13.475L15.6866 17.0619L12.4653 15.3684C12.174 15.2152 11.826 15.2152 11.5347 15.3684L8.31341 17.0619L8.92861 13.475C8.98425 13.1506 8.8767 12.8196 8.64102 12.5899L6.03497 10.0496L9.63644 9.52628C9.96215 9.47895 10.2437 9.27438 10.3894 8.97924L12 5.71576Z",
       fill: "currentColor"
     }))
   },
   'star-empty': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Star outline', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Star outline', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M12 5.71576L13.6106 8.97924C13.7563 9.27438 14.0379 9.47895 14.3636 9.52628L17.965 10.0496L15.359 12.5899C15.1233 12.8196 15.0157 13.1506 15.0714 13.475L15.6866 17.0619L12.4653 15.3684C12.174 15.2152 11.826 15.2152 11.5347 15.3684L8.31341 17.0619L8.92861 13.475C8.98425 13.1506 8.8767 12.8196 8.64102 12.5899L6.03497 10.0496L9.63644 9.52628C9.96215 9.47895 10.2437 9.27438 10.3894 8.97924L12 5.71576Z"
     }))
   },
   'flag': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Flag', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Flag', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M6.75 19.25V4.75M6.75 5.75H17.25L15.25 9.25L17.25 12.75H6.75",
       strokeLinejoin: "round"
     }))
   },
   'trophy': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Trophy', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Trophy', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M8.25 4.75H15.75V10C15.75 12.0711 14.0711 13.75 12 13.75C9.92893 13.75 8.25 12.0711 8.25 10V4.75Z",
       strokeLinejoin: "round"
@@ -76,7 +76,7 @@ const ICONS = {
     }))
   },
   'medal': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Medal', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Medal', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M8.25 4.75L10.5 10.5M15.75 4.75L13.5 10.5"
     }), (0,external_React_namespaceObject.createElement)("circle", {
@@ -92,7 +92,7 @@ const ICONS = {
     }))
   },
   'rocket': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Rocket', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Rocket', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M12 4.25C14.5 6 15.5 8.75 15.5 11.5V15.25H8.5V11.5C8.5 8.75 9.5 6 12 4.25Z",
       strokeLinejoin: "round"
@@ -106,14 +106,14 @@ const ICONS = {
     }))
   },
   'heart': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Heart', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Heart', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M12 18.5C12 18.5 4.75 14.25 4.75 9.25C4.75 7.17893 6.42893 5.5 8.5 5.5C9.95 5.5 11.25 6.3 12 7.5C12.75 6.3 14.05 5.5 15.5 5.5C17.5711 5.5 19.25 7.17893 19.25 9.25C19.25 14.25 12 18.5 12 18.5Z",
       strokeLinejoin: "round"
     }))
   },
   'cake': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Cake', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Cake', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M5.25 19.25H18.75M6 19.25V13C6 12.3096 6.55964 11.75 7.25 11.75H16.75C17.4404 11.75 18 12.3096 18 13V19.25M6 15.25C7.5 15.25 7.5 16.25 9 16.25C10.5 16.25 10.5 15.25 12 15.25C13.5 15.25 13.5 16.25 15 16.25C16.5 16.25 16.5 15.25 18 15.25M12 11.75V8.75"
     }), (0,external_React_namespaceObject.createElement)("path", {
@@ -122,7 +122,7 @@ const ICONS = {
     }))
   },
   'target': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Target', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Target', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("circle", {
       cx: "12",
       cy: "12",
@@ -140,14 +140,14 @@ const ICONS = {
     }))
   },
   'bolt': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Lightning', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Lightning', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M13.25 4.75L6.75 13.25H12L10.75 19.25L17.25 10.75H12L13.25 4.75Z",
       strokeLinejoin: "round"
     }))
   },
   'sparkles': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Sparkles', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Sparkles', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M10 4.75L11.25 9.25L15.75 10.5L11.25 11.75L10 16.25L8.75 11.75L4.25 10.5L8.75 9.25L10 4.75Z",
       strokeLinejoin: "round"
@@ -157,7 +157,7 @@ const ICONS = {
     }))
   },
   'briefcase': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Briefcase', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Briefcase', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M4.75 9C4.75 8.30964 5.30964 7.75 6 7.75H18C18.6904 7.75 19.25 8.30964 19.25 9V17.5C19.25 18.1904 18.6904 18.75 18 18.75H6C5.30964 18.75 4.75 18.1904 4.75 17.5V9Z"
     }), (0,external_React_namespaceObject.createElement)("path", {
@@ -165,13 +165,13 @@ const ICONS = {
     }))
   },
   'building': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Building', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Building', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M6.75 19.25V5.75C6.75 5.19772 7.19772 4.75 7.75 4.75H16.25C16.8023 4.75 17.25 5.19772 17.25 5.75V19.25M4.75 19.25H19.25M9.75 8H10.75M13.25 8H14.25M9.75 11.25H10.75M13.25 11.25H14.25M9.75 14.5H10.75M13.25 14.5H14.25M10.75 19.25V17H13.25V19.25"
     }))
   },
   'graduation-cap': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Graduation cap', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Graduation cap', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M12 5.25L3.75 9.25L12 13.25L20.25 9.25L12 5.25Z",
       strokeLinejoin: "round"
@@ -180,21 +180,21 @@ const ICONS = {
     }))
   },
   'book': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Book', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Book', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M12 7.25C10.5 5.9 8.5 5.25 4.75 5.25V17.25C8.5 17.25 10.5 17.9 12 19.25M12 7.25C13.5 5.9 15.5 5.25 19.25 5.25V17.25C15.5 17.25 13.5 17.9 12 19.25M12 7.25V19.25",
       strokeLinejoin: "round"
     }))
   },
   'map': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Map', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Map', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M9.25 5.25L4.75 7V18.75L9.25 17L14.75 18.75L19.25 17V5.25L14.75 7L9.25 5.25ZM9.25 5.25V17M14.75 7V18.75",
       strokeLinejoin: "round"
     }))
   },
   'camera': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Camera', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Camera', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M4.75 8.75C4.75 8.05964 5.30964 7.5 6 7.5H8.25L9.5 5.5H14.5L15.75 7.5H18C18.6904 7.5 19.25 8.05964 19.25 8.75V17C19.25 17.6904 18.6904 18.25 18 18.25H6C5.30964 18.25 4.75 17.6904 4.75 17V8.75Z",
       strokeLinejoin: "round"
@@ -205,20 +205,20 @@ const ICONS = {
     }))
   },
   'coffee': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Coffee', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Coffee', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M5.75 9.75H15.25V14C15.25 16.3472 13.3472 18.25 11 18.25H10C7.65279 18.25 5.75 16.3472 5.75 14V9.75ZM15.25 11H16.5C17.4665 11 18.25 11.7835 18.25 12.75C18.25 13.7165 17.4665 14.5 16.5 14.5H15M8.5 4.75V7M11 4.75V7M13.5 4.75V7"
     }))
   },
   'leaf': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Leaf', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Leaf', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M5.75 18.25C5.75 18.25 5 11.5 9.25 8.25C13 5.4 18.25 5.75 18.25 5.75C18.25 5.75 18.75 11.5 15.25 15C11.75 18.5 5.75 18.25 5.75 18.25ZM5.75 18.25L12.5 11.5",
       strokeLinejoin: "round"
     }))
   },
   'calendar': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Calendar', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Calendar', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M4.75 7.25L4.75 18C4.75 18.6904 5.30964 19.25 6 19.25H18C18.6904 19.25 19.25 18.6904 19.25 18V7.25V6C19.25 5.30964 18.6904 4.75 18 4.75H6C5.30964 4.75 4.75 5.30964 4.75 6V7.25ZM19.25 7.25H4.75M7.25 10.75H9.25M11 10.75H13M14.75 10.75H16.75M7.25 14.5H9.25M11 14.5H13M14.75 14.5H16.75"
     }), (0,external_React_namespaceObject.createElement)("path", {
@@ -227,7 +227,7 @@ const ICONS = {
     }))
   },
   'scheduled': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Scheduled', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Scheduled', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M12 19.25C16.0041 19.25 19.25 16.0041 19.25 12C19.25 7.99594 16.0041 4.75 12 4.75C7.99594 4.75 4.75 7.99594 4.75 12C4.75 16.0041 7.99594 19.25 12 19.25Z",
       strokeLinejoin: "round"
@@ -236,7 +236,7 @@ const ICONS = {
     }))
   },
   'time': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Clock', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Clock', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M12 19.25C16.0041 19.25 19.25 16.0041 19.25 12C19.25 7.99594 16.0041 4.75 12 4.75C7.99594 4.75 4.75 7.99594 4.75 12C4.75 16.0041 7.99594 19.25 12 19.25Z",
       strokeLinejoin: "round"
@@ -245,13 +245,13 @@ const ICONS = {
     }))
   },
   'check': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Check', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Check', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M7 12L10 15L17 8"
     }))
   },
   'published': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Published', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Published', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M12 19.25C16.0041 19.25 19.25 16.0041 19.25 12C19.25 7.99594 16.0041 4.75 12 4.75C7.99594 4.75 4.75 7.99594 4.75 12C4.75 16.0041 7.99594 19.25 12 19.25Z",
       strokeLinejoin: "round"
@@ -260,7 +260,7 @@ const ICONS = {
     }))
   },
   'plus-circle': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Plus', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Plus', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M8.25 12H12M12 12H15.75M12 12V8.25M12 12V15.75"
     }), (0,external_React_namespaceObject.createElement)("path", {
@@ -269,44 +269,44 @@ const ICONS = {
     }))
   },
   'home': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Home', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Home', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M13.75 19.25H19.25V8.5L12 5L4.75 8.5V19.25H10.25M13.75 19.25V13.7H10.25V19.25M13.75 19.25H10.25"
     }))
   },
   'institution': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Institution', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Institution', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M19.75 19.25H4.25M7 10.5V17M12 10.5V17M17 10.5V17M19.75 8.25H4.25L12 4.75L19.75 8.25Z"
     }))
   },
   'people': {
-    label: (0,external_wp_i18n_namespaceObject.__)('People', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('People', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M4.5 17V15C4.5 13.8954 5.39543 13 6.5 13H10.5C11.6046 13 12.5 13.8954 12.5 15V17M15 13H17.5C18.6046 13 19.5 13.8954 19.5 15V17M10.25 8.5C10.25 9.4665 9.4665 10.25 8.5 10.25C7.5335 10.25 6.75 9.4665 6.75 8.5C6.75 7.5335 7.5335 6.75 8.5 6.75C9.4665 6.75 10.25 7.5335 10.25 8.5ZM17.25 8.5C17.25 9.4665 16.4665 10.25 15.5 10.25C14.5335 10.25 13.75 9.4665 13.75 8.5C13.75 7.5335 14.5335 6.75 15.5 6.75C16.4665 6.75 17.25 7.5335 17.25 8.5Z"
     }))
   },
   'globe': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Globe', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Globe', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M12 4.75C8.87453 4.75 6.21099 6.72773 5.19257 9.5M18.8074 14.5C19.0937 13.7207 19.25 12.8786 19.25 12C19.25 11.1214 19.0937 10.2793 18.8074 9.5C17.789 6.72773 15.1255 4.75 12 4.75M12 4.75C11 5.5 9 8.63218 9 12C9 15.3678 11 18.5 12 19.25M12 4.75C13 5.5 15 8.63218 15 12C15 15.3678 13 18.5 12 19.25M5.19257 9.5C4.90628 10.2793 4.75 11.1214 4.75 12C4.75 12.8786 4.90629 13.7207 5.19257 14.5C6.21099 17.2723 8.87453 19.25 12 19.25M12 19.25C15.1255 19.25 17.789 17.2723 18.8074 14.5M5.19257 9.5L18.8074 9.5M5.19257 14.5L18.8074 14.5",
       strokeLinejoin: "round"
     }))
   },
   'megaphone': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Megaphone', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Megaphone', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M13.4999 14.0178C13.4903 15.6665 12.1509 17 10.5 17C8.84315 17 7.5 15.6569 7.5 14C7.5 13.6412 7.56297 13.2972 7.67847 12.9783M7.67847 12.9783L13.4999 14.0178L19 15V7L5 10V12.5L7.67847 12.9783Z"
     }))
   },
   'gift': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Gift', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Gift', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M12 19.25H18C18.6904 19.25 19.25 18.6904 19.25 18V10C19.25 9.30964 18.6904 8.75 18 8.75H12M12 19.25H6C5.30964 19.25 4.75 18.6904 4.75 18V10C4.75 9.30964 5.30964 8.75 6 8.75H12M12 19.25V8.75M12 8.75V6.75M12 8.75H9.5C8.11929 8.75 7 7.85457 7 6.75C7 5.64543 8.11929 4.75 9.5 4.75C10.8807 4.75 12 5.64543 12 6.75M12 8.75H14.5C15.8807 8.75 17 7.85457 17 6.75C17 5.64543 15.8807 4.75 14.5 4.75C13.1193 4.75 12 5.64543 12 6.75"
     }))
   },
   'bell': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Bell', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Bell', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M16.25 9C16.25 6.65279 14.3472 4.75 12 4.75C9.65279 4.75 7.75 6.65279 7.75 9V12C7.75 13.6 7 15.25 5 15.25H19C17 15.25 16.25 13.6 16.25 12V9Z"
     }), (0,external_React_namespaceObject.createElement)("path", {
@@ -315,20 +315,20 @@ const ICONS = {
     }))
   },
   'tip': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Lightbulb', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Lightbulb', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M8 18.25L16 18.25M10 21.25H14M18 9C18 12.3137 15.3137 15 12 15C8.68629 15 6 12.3137 6 9C6 5.68629 8.68629 3 12 3C15.3137 3 18 5.68629 18 9Z"
     }))
   },
   'info': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Info', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Info', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M12 16V11M12 9.5V8M19.25 12C19.25 16.0041 16.0041 19.25 12 19.25C7.99594 19.25 4.75 16.0041 4.75 12C4.75 7.99594 7.99594 4.75 12 4.75C16.0041 4.75 19.25 7.99594 19.25 12Z",
       strokeLinejoin: "round"
     }))
   },
   'help': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Question', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Question', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M9.75 10.25C9.75 9.00736 10.7574 8 12 8C13.2426 8 14.25 9.00736 14.25 10.25C14.25 11.4083 13.3748 12.3621 12.2496 12.4863C12.1124 12.5015 12 12.6119 12 12.75V14M12 15V16.5"
     }), (0,external_React_namespaceObject.createElement)("path", {
@@ -337,7 +337,7 @@ const ICONS = {
     }))
   },
   'lifesaver': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Lifesaver', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Lifesaver', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M16.0659 6.51992L15.0052 8.28769L15.7123 8.9948L17.4801 7.93414L16.0659 6.51992Z",
       fill: "currentColor",
@@ -369,43 +369,43 @@ const ICONS = {
     }))
   },
   'shield': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Shield', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Shield', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M18 6.75V10.5C18 14.4187 15.4956 17.7524 12 18.9879C8.50442 17.7524 6 14.4187 6 10.5V6.75L12 4L18 6.75Z"
     }))
   },
   'lock': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Lock', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Lock', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M9.25 10.75H7.75C7.47386 10.75 7.25 10.9739 7.25 11.25V17.25C7.25 17.5261 7.47386 17.75 7.75 17.75H16.25C16.5261 17.75 16.75 17.5261 16.75 17.25V11.25C16.75 10.9739 16.5261 10.75 16.25 10.75H14.75M9.25 10.75V7.5C9.25 5.98122 10.4812 4.75 12 4.75C13.5188 4.75 14.75 5.98122 14.75 7.5V10.75M9.25 10.75H14.75"
     }))
   },
   'unlock': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Unlock', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Unlock', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M14.75 10.75H16.25C16.5261 10.75 16.75 10.9739 16.75 11.25V17.25C16.75 17.5261 16.5261 17.75 16.25 17.75H7.75C7.47386 17.75 7.25 17.5261 7.25 17.25V11.25C7.25 10.9739 7.47386 10.75 7.75 10.75H14.75ZM14.75 10.75V7.5C14.75 5.98122 13.5188 4.75 12 4.75C10.4812 4.75 9.25 5.98122 9.25 7.5V7.7368"
     }))
   },
   'key': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Key', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Key', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M11.75 12C11.75 13.7949 10.2949 15.25 8.5 15.25C6.70507 15.25 5.25 13.7949 5.25 12C5.25 10.2051 6.70507 8.75 8.5 8.75C10.2949 8.75 11.75 10.2051 11.75 12ZM11.75 12H15.75M19 12H16.25M15.75 12V15H16.25V12M15.75 12H16.25"
     }))
   },
   'trending-up': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Trending up', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Trending up', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M3.5 15.5L9 10L13 14L19 8M14 8H19V13"
     }))
   },
   'chart-bar': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Bar chart', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Bar chart', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M6.75 20V10M12 20V5M17.25 20V14"
     }))
   },
   'currency-dollar': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Dollar', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Dollar', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M14.5 10.25C14.5 9.5 13.6 8.5 12 8.5M12 8.5C8.88026 8.5 8.81164 12 12 12C15.1884 12 15.1197 15.5 12 15.5M12 8.5L12 7.5M9.5 13.75C9.5 14.5 10.4 15.5 12 15.5M12 15.5V16.5",
       strokeLinecap: "round"
@@ -415,7 +415,7 @@ const ICONS = {
     }))
   },
   'currency-euro': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Euro', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Euro', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M19.25 12C19.25 16.0041 16.0041 19.25 12 19.25C7.99594 19.25 4.75 16.0041 4.75 12C4.75 7.99594 7.99594 4.75 12 4.75C16.0041 4.75 19.25 7.99594 19.25 12Z",
       strokeLinecap: "round"
@@ -425,7 +425,7 @@ const ICONS = {
     }))
   },
   'currency-pound': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Pound', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Pound', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M19.25 12C19.25 16.0041 16.0041 19.25 12 19.25C7.99594 19.25 4.75 16.0041 4.75 12C4.75 7.99594 7.99594 4.75 12 4.75C16.0041 4.75 19.25 7.99594 19.25 12Z",
       strokeLinecap: "round"
@@ -436,7 +436,7 @@ const ICONS = {
     }))
   },
   'payment': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Payment', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Payment', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M3.75 7C3.75 6.30964 4.30964 5.75 5 5.75H19C19.6904 5.75 20.25 6.30964 20.25 7V17C20.25 17.6904 19.6904 18.25 19 18.25H5C4.30964 18.25 3.75 17.6904 3.75 17V7Z"
     }), (0,external_React_namespaceObject.createElement)("path", {
@@ -445,7 +445,7 @@ const ICONS = {
     }))
   },
   'cart': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Cart', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Cart', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M9 12.5L6.8 7L6 5H3.5M9 12.5L8.32692 14.1154C8.05247 14.7741 8.53642 15.5 9.25 15.5H17.5M9 12.5H14.8561C15.2482 12.5 15.6042 12.2708 15.7665 11.9138L17.6787 7.7069C17.8292 7.37585 17.5871 7 17.2235 7H6.8"
     }), (0,external_React_namespaceObject.createElement)("path", {
@@ -457,37 +457,37 @@ const ICONS = {
     }))
   },
   'store': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Store', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Store', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M4.75 10.25V19.25H10.25M4.75 10.25H3.75V9L4.75 4.75H8.5M4.75 10.25H8M19.25 10.25V19.25H13.75M19.25 10.25H20.25V9L19.25 4.75H15.5M19.25 10.25H16M13.75 19.25V13.7H10.25V19.25M13.75 19.25H10.25M12 4.75V10.25M12 4.75H15.5M12 4.75H8.5M12 10.25H16M12 10.25H8M16 10.25V9L15.5 4.75M8 10.25V9L8.5 4.75"
     }))
   },
   'shipping': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Shipping', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Shipping', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M14 15V8M14 15H14.6684M14 15H8.83159M14 8V6H5C4.44772 6 4 6.44772 4 7V15H5.66841M14 8L20 11V14C20 14.5523 19.5523 15 19 15H17.8316M17.8316 15C17.5507 14.4088 16.9481 14 16.25 14C15.5519 14 14.9493 14.4088 14.6684 15M17.8316 15C17.9396 15.2273 18 15.4816 18 15.75C18 16.7165 17.2165 17.5 16.25 17.5C15.2835 17.5 14.5 16.7165 14.5 15.75C14.5 15.4816 14.5604 15.2273 14.6684 15M14.6684 15H8.83159M8.83159 15C8.55073 14.4088 7.9481 14 7.25 14C6.5519 14 5.94927 14.4088 5.66841 15M8.83159 15C8.93958 15.2273 9 15.4816 9 15.75C9 16.7165 8.2165 17.5 7.25 17.5C6.2835 17.5 5.5 16.7165 5.5 15.75C5.5 15.4816 5.56042 15.2273 5.66841 15"
     }))
   },
   'send': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Send', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Send', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M4.75 13V18L19 12L4.75 6V11M4.75 13L7.5 12L4.75 11M4.75 13V11"
     }))
   },
   'envelope': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Envelope', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Envelope', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M20.25 8.5V7C20.25 6.30964 19.6904 5.75 19 5.75H5C4.30964 5.75 3.75 6.30964 3.75 7V8.5M20.25 8.5V17C20.25 17.6904 19.6904 18.25 19 18.25H5C4.30964 18.25 3.75 17.6904 3.75 17V8.5M20.25 8.5L12 14.5L3.75 8.5"
     }))
   },
   'comment': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Comment', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Comment', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M18 5.5H6C5.30964 5.5 4.75 6.05964 4.75 6.75V16V18.4096C4.75 18.8725 5.32471 19.0869 5.62784 18.7371L8 16H18C18.6904 16 19.25 15.4404 19.25 14.75V6.75C19.25 6.05964 18.6904 5.5 18 5.5Z"
     }))
   },
   'quote': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Quote', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Quote', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M10 11.25V6.75H4.75V11.25H10ZM10 11.25V16C10 17.5 9.5 19 6 19M19 11.25V6.75H13.75V11.25H19ZM19 11.25V16C19 17.5 18.5 19 15 19"
     }), (0,external_React_namespaceObject.createElement)("path", {
@@ -501,7 +501,7 @@ const ICONS = {
     }))
   },
   'pencil': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Pencil', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Pencil', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M5 19.25H12"
     }), (0,external_React_namespaceObject.createElement)("path", {
@@ -510,13 +510,13 @@ const ICONS = {
     }))
   },
   'image': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Image', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Image', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M19.25 14.2513L16.0707 11.0707C16.0317 11.0317 15.9683 11.0317 15.9293 11.0707L12.0584 14.9416C12.0245 14.9755 11.9713 14.9806 11.9316 14.9537L8.65791 12.7392C8.62313 12.7156 8.57736 12.7163 8.54332 12.7409L4.75 15.4808M19.25 14.2513V6C19.25 5.30964 18.6904 4.75 18 4.75H6C5.30964 4.75 4.75 5.30964 4.75 6V15.4808M19.25 14.2513V18C19.25 18.6904 18.6904 19.25 18 19.25H6C5.30964 19.25 4.75 18.6904 4.75 18V15.4808"
     }))
   },
   'video': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Video', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Video', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M10 15L15 12L10 9V15Z",
       fill: "currentColor",
@@ -526,7 +526,7 @@ const ICONS = {
     }))
   },
   'audio': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Audio', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Audio', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M13.25 16.5C13.25 18.0188 12.0188 19.25 10.5 19.25C8.98122 19.25 7.75 18.0188 7.75 16.5C7.75 14.9812 8.98122 13.75 10.5 13.75C12.0188 13.75 13.25 14.9812 13.25 16.5Z",
       fill: "currentColor",
@@ -536,14 +536,14 @@ const ICONS = {
     }))
   },
   'code': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Code', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Code', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M7.99997 7L3.70708 11.2929C3.31655 11.6834 3.31655 12.3166 3.70708 12.7071L7.99997 17M16 17L20.2929 12.7071C20.6834 12.3166 20.6834 11.6834 20.2929 11.2929L16 7",
       strokeLinejoin: "round"
     }))
   },
   'cog': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Settings', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Settings', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M5.38646 8.95505C5.36302 8.99564 5.37092 9.04706 5.40547 9.07874L6.96476 10.509C7.08306 10.1089 7.24777 9.72864 7.45264 9.37456C7.66022 9.01579 7.90904 8.68387 8.19262 8.38527L6.17287 7.74956C6.12816 7.73549 6.07968 7.75436 6.05624 7.79495L5.38646 8.95505Z",
       fill: "currentColor",
@@ -575,55 +575,55 @@ const ICONS = {
     }))
   },
   'tool': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Tool', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Tool', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M14.5 13.25C16.5711 13.25 18.25 11.5711 18.25 9.5C18.25 9.03597 18.1657 8.59162 18.0116 8.18143C17.9867 8.11497 17.9017 8.09828 17.8515 8.14848L15.7071 10.2929C15.3166 10.6834 14.6834 10.6834 14.2929 10.2929L13.7071 9.70711C13.3166 9.31658 13.3166 8.68342 13.7071 8.29289L15.8515 6.14848C15.9017 6.09828 15.885 6.01334 15.8186 5.98838C15.4084 5.83428 14.964 5.75 14.5 5.75C12.4289 5.75 10.75 7.42893 10.75 9.5C10.75 10.0166 10.8545 10.5088 11.0434 10.9566L5.70711 16.2929C5.31658 16.6834 5.31658 17.3166 5.70711 17.7071L6.2929 18.2929C6.68342 18.6834 7.31658 18.6834 7.70711 18.2929L13.0434 12.9566C13.4912 13.1455 13.9834 13.25 14.5 13.25Z"
     }))
   },
   'bug': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Bug', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Bug', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M16.25 10.5V13.5M16.25 10.5H19M16.25 10.5C16.25 9.19911 15.6655 8.03474 14.7449 7.25515M16.25 13.5C16.25 15.8472 14.3472 17.75 12 17.75C9.65279 17.75 7.75 15.8472 7.75 13.5L7.75 10.5M7.75 10.5H5M7.75 10.5C7.75 9.19911 8.33447 8.03474 9.25515 7.25515M16.25 13.5L19 13.5M7.75 13.5L5 13.5M17 5L14.7449 7.25515M14.7449 7.25515C14.0043 6.62811 13.0463 6.25 12 6.25C10.9537 6.25 9.99566 6.62811 9.25515 7.25515M7 5L9.25515 7.25515"
     }))
   },
   'cloud': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Cloud', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Cloud', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M16.5 10.25C16.5 8.04086 14.7091 6.25 12.5 6.25C10.4456 6.25 8.75298 7.79872 8.5259 9.79233C8.35472 9.76448 8.17905 9.75 8 9.75C6.20507 9.75 4.75 11.2051 4.75 13C4.75 14.7949 6.20507 16.25 8 16.25H16.5C18.0188 16.25 19.25 15.0188 19.25 13.5C19.25 11.9812 18.0188 10.75 16.5 10.75L16.469 10.7502C16.4895 10.5863 16.5 10.4194 16.5 10.25Z"
     }))
   },
   'download': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Download', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Download', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M12 3V16M6 10.5L12 16L17.5 10.5M4.75 15V19.25H19.25V15"
     }))
   },
   'upload': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Upload', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Upload', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M4.75 15V19.25H12M12 19.25V4.5M12 19.25H19.25V15M17.5 10L12 4.5L6.5 10"
     }))
   },
   'desktop': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Desktop', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Desktop', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M4.75 16.75V17H3.25C3.11193 17 3 17.1119 3 17.25H21C21 17.1119 20.8881 17 20.75 17H19.25V16.75M4.75 16.75V8.5C4.75 7.80964 5.30964 7.25 6 7.25H18C18.6904 7.25 19.25 7.80964 19.25 8.5V16.75M4.75 16.75H19.25"
     }))
   },
   'mobile': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Mobile', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Mobile', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M11 16.5H13M16.25 18V6C16.25 5.30964 15.6904 4.75 15 4.75H9C8.30964 4.75 7.75 5.30964 7.75 6L7.75 18C7.75 18.6904 8.30964 19.25 9 19.25H15C15.6904 19.25 16.25 18.6904 16.25 18Z"
     }))
   },
   'thumbs-up': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Thumbs up', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Thumbs up', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M4.00002 12L5.00001 20M13.2295 4.75C12.7709 4.75 12.3398 4.96848 12.0686 5.33829L7.06032 12.1678C7.02166 12.2205 7.00519 12.2862 7.01443 12.351L7.87735 18.3914C7.94773 18.8841 8.36965 19.25 8.8673 19.25L17.2725 19.25C17.7062 19.25 18.0905 18.9705 18.224 18.5578L20.2211 12.3848C20.4823 11.5774 19.8804 10.75 19.0318 10.75L14.9758 10.75C14.3435 10.75 13.8711 10.1689 14 9.55L14.6389 6.48326C14.8252 5.58927 14.1427 4.75 13.2295 4.75Z"
     }))
   },
   'seen': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Eye', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Eye', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M20.0645 13C18.5918 10.0366 15.5337 8 12 8C8.46631 8 5.40825 10.0366 3.93555 13"
     }), (0,external_React_namespaceObject.createElement)("circle", {
@@ -634,7 +634,7 @@ const ICONS = {
     }))
   },
   'tag': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Tag', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Tag', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M19.25 12.5429V4.85C19.25 4.79477 19.20523 4.75 19.15 4.75H11.4571C11.3245 4.75 11.1973 4.80268 11.1036 4.89645L3.8536 12.1464C3.6583 12.3417 3.6583 12.6583 3.8536 12.8536L11.1464 20.1464C11.3417 20.3417 11.6583 20.3417 11.8536 20.1464L19.10355 12.8964C19.19732 12.8027 19.25 12.6755 19.25 12.5429Z"
     }), (0,external_React_namespaceObject.createElement)("path", {
@@ -644,25 +644,25 @@ const ICONS = {
     }))
   },
   'archive': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Archive', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Archive', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M8.5 11H15.5M8.5 14.5H15.5M20.25 17.5V8.5C20.25 7.80964 19.6904 7.25 19 7.25H13.3463C12.8352 7.25 12.3755 6.93881 12.1857 6.46424L11.8143 5.53576C11.6245 5.06119 11.1648 4.75 10.6537 4.75H5C4.30964 4.75 3.75 5.30964 3.75 6V17.5C3.75 18.1904 4.30964 18.75 5 18.75H19C19.6904 18.75 20.25 18.1904 20.25 17.5Z"
     }))
   },
   'link': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Link', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Link', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M9.5 12L14.5 12M10 7.75H8.25C5.90279 7.75 4 9.65279 4 12C4 14.3472 5.90279 16.25 8.25 16.25H10M14 16.25H15.75C18.0972 16.25 20 14.3472 20 12C20 9.65279 18.0972 7.75 15.75 7.75L14 7.75"
     }))
   },
   'folder': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Folder', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Folder', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M3.75 6V17.5C3.75 18.1904 4.30964 18.75 5 18.75H19C19.6904 18.75 20.25 18.1904 20.25 17.5V8.5C20.25 7.80964 19.6904 7.25 19 7.25H13.3463C12.8352 7.25 12.3755 6.93881 12.1857 6.46424L11.8143 5.53576C11.6245 5.06119 11.1648 4.75 10.6537 4.75H5C4.30964 4.75 3.75 5.30964 3.75 6Z"
     }))
   },
   'file': {
-    label: (0,external_wp_i18n_namespaceObject.__)('File', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('File', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M14 4.75V7.75C14 8.44036 14.5596 9 15.25 9H18.25"
     }), (0,external_React_namespaceObject.createElement)("path", {
@@ -671,37 +671,37 @@ const ICONS = {
     }))
   },
   'search': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Search', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Search', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M5 19L9.28769 14.7123M18.25 11C18.25 13.8995 15.8995 16.25 13 16.25C10.1005 16.25 7.75 13.8995 7.75 11C7.75 8.10051 10.1005 5.75 13 5.75C15.8995 5.75 18.25 8.10051 18.25 11Z"
     }))
   },
   'share': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Share', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Share', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M15.75 5.69118V7C15.75 7.13807 15.8619 7.25 16 7.25H18C18.1381 7.25 18.25 7.13807 18.25 7V5C18.25 4.86193 18.1381 4.75 18 4.75H16C15.8619 4.75 15.75 4.86193 15.75 5V5.69118ZM15.75 5.69118L8.25 11.4265M15.75 18.3088V19C15.75 19.1381 15.8619 19.25 16 19.25H18C18.1381 19.25 18.25 19.1381 18.25 19V17C18.25 16.8619 18.1381 16.75 18 16.75H16C15.8619 16.75 15.75 16.8619 15.75 17V18.3088ZM15.75 18.3088L8.25 12.5735M8.25 11.4265V11C8.25 10.8619 8.13807 10.75 8 10.75H6C5.86193 10.75 5.75 10.8619 5.75 11V13C5.75 13.1381 5.86193 13.25 6 13.25H8C8.13807 13.25 8.25 13.1381 8.25 13V12.5735M8.25 11.4265V12.5735"
     }))
   },
   'tablet': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Tablet', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Tablet', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M10 16.5H14M18.25 18V6C18.25 5.30964 17.6904 4.75 17 4.75H7C6.30964 4.75 5.75 5.30964 5.75 6L5.75 18C5.75 18.6904 6.30964 19.25 7 19.25H17C17.6904 19.25 18.25 18.6904 18.25 18Z"
     }))
   },
   'trending-down': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Trending down', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Trending down', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M3.5 8.5L9 14L13 10L19 16M14 16H19V11"
     }))
   },
   'thumbs-down': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Thumbs down', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Thumbs down', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M20 12L19 4M10.7705 19.25C11.2291 19.25 11.6602 19.0315 11.9314 18.6617L16.9397 11.8322C16.9784 11.7795 16.9948 11.7138 16.9856 11.649L16.1227 5.60858C16.0523 5.11593 15.6304 4.75 15.1327 4.75H6.72751C6.29382 4.75 5.90956 5.02955 5.77606 5.44218L3.77889 11.6152C3.51769 12.4226 4.11964 13.25 4.96819 13.25H9.02424C9.65647 13.25 10.129 13.8311 10 14.45L9.3611 17.5167C9.17485 18.4107 9.8573 19.25 10.7705 19.25Z"
     }))
   },
   'star-half': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Half star', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Half star', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M12 5.71576L13.6106 8.97924C13.7563 9.27438 14.0379 9.47895 14.3636 9.52628L17.965 10.0496L15.359 12.5899C15.1233 12.8196 15.0157 13.1506 15.0714 13.475L15.6866 17.0619L12.4653 15.3684C12.174 15.2152 11.826 15.2152 11.5347 15.3684L8.31341 17.0619L8.92861 13.475C8.98425 13.1506 8.8767 12.8196 8.64102 12.5899L6.03497 10.0496L9.63644 9.52628C9.96215 9.47895 10.2437 9.27438 10.3894 8.97924L12 5.71576Z"
     }), (0,external_React_namespaceObject.createElement)("path", {
@@ -711,45 +711,45 @@ const ICONS = {
     }))
   },
   'caution': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Caution', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Caution', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M12 8L12 13M12 14.5L12 16M4.75 12C4.75 7.99593 7.99594 4.75 12 4.75C16.0041 4.75 19.25 7.99594 19.25 12C19.25 16.0041 16.0041 19.25 12 19.25C7.99594 19.25 4.75 16.0041 4.75 12Z",
       strokeLinejoin: "round"
     }))
   },
   'error': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Warning', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Warning', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M12 9L12 14M12 15.5V17M11.1284 5.04947L3.83827 18.0097C3.46331 18.6763 3.94502 19.5 4.70985 19.5H19.2902C20.055 19.5 20.5367 18.6763 20.1617 18.0097L12.8716 5.04947C12.4893 4.36982 11.5107 4.36982 11.1284 5.04947Z"
     }))
   },
   'play': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Play', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Play', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M8.25 16.75L15.25 12L8.25 7.25L8.25 16.75Z",
       fill: "currentColor"
     }))
   },
   'percent': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Percent', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Percent', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M5.5 18.5L18.5 5.5M10.25 8C10.25 9.24264 9.24264 10.25 8 10.25C6.75736 10.25 5.75 9.24264 5.75 8C5.75 6.75736 6.75736 5.75 8 5.75C9.24264 5.75 10.25 6.75736 10.25 8ZM18.25 16C18.25 17.2426 17.2426 18.25 16 18.25C14.7574 18.25 13.75 17.2426 13.75 16C13.75 14.7574 14.7574 13.75 16 13.75C17.2426 13.75 18.25 14.7574 18.25 16Z"
     }))
   },
   'database': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Database', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Database', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M18.25 6.25C18.25 7.63071 15.4518 8.75 12 8.75C8.54822 8.75 5.75 7.63071 5.75 6.25M18.25 6.25C18.25 4.86929 15.4518 3.75 12 3.75C8.54822 3.75 5.75 4.86929 5.75 6.25M18.25 6.25V12M5.75 6.25V12M18.25 12C18.25 13.3807 15.4518 14.5 12 14.5C8.54822 14.5 5.75 13.3807 5.75 12M18.25 12V17.75C18.25 19.1307 15.4518 20.25 12 20.25C8.54822 20.25 5.75 19.1307 5.75 17.75V12"
     }))
   },
   'brush': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Brush', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Brush', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M17 15.25L17.5858 14.6642C18.3668 13.8832 18.3668 12.6168 17.5858 11.8358L16.7071 10.9571C16.3166 10.5666 16.3166 9.93342 16.7071 9.54289L20 6.25C20.5523 5.69772 20.5523 4.80228 20 4.25C19.4477 3.69772 18.5523 3.69771 18 4.25L14.7071 7.54289C14.3166 7.93342 13.6834 7.93342 13.2929 7.54289L12.4142 6.66421C11.6332 5.88316 10.3668 5.88316 9.58579 6.66421L9 7.25M17 15.25L14.1213 18.1287C12.9497 19.3003 11.0503 19.3003 9.87868 18.1287L8 16.25M17 15.25L9 7.25M9 7.25L4 12.25L6 14.25M6 14.25L8 12.25M6 14.25L8 16.25M8 16.25L10 14.25"
     }))
   },
   'language': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Language', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Language', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M3 6H9.5M16 6H13.5M9.5 6V3M9.5 6H13.5M13.5 6C13.0477 7.24386 11.7361 9.79194 9.44037 12.5512M5.5 16.5C7.04336 15.2139 8.35238 13.8588 9.44037 12.5512M6.5 8C6.9232 8.9522 7.93743 10.7507 9.44037 12.5512M12.5 15.5C11.3314 14.6235 10.305 13.587 9.44037 12.5512"
     }), (0,external_React_namespaceObject.createElement)("path", {
@@ -757,13 +757,13 @@ const ICONS = {
     }))
   },
   'receipt': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Receipt', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Receipt', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M8 10H16M8 14H16M19.25 4.75V19L16.5 17.75L14 19.25L12 17.75L10 19.25L7.5 17.75L4.75 19V4.75L7.5 6L10 4.5L12 6L14 4.5L16.5 6L19.25 4.75Z"
     }))
   },
   'reaction': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Smile', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Smile', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M4.75 12C4.75 7.99593 7.99594 4.75 12 4.75C16.0041 4.75 19.25 7.99594 19.25 12C19.25 16.0041 16.0041 19.25 12 19.25C7.99594 19.25 4.75 16.0041 4.75 12Z",
       strokeLinejoin: "round"
@@ -783,7 +783,7 @@ const ICONS = {
     }))
   },
   'update': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Update', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Update', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M19.5 6V9.5H16M4.5 18V14.5H8"
     }), (0,external_React_namespaceObject.createElement)("path", {
@@ -791,19 +791,19 @@ const ICONS = {
     }))
   },
   'backup': {
-    label: (0,external_wp_i18n_namespaceObject.__)('History', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('History', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M5.18723 9.52035C6.39058 6.21416 9.79402 4.24918 13.25895 4.86014C16.72388 5.4711 19.25 8.48162 19.25 12C19.25 15.51838 16.72388 18.5289 13.25895 19.13986C9.79402 19.75082 6.39058 17.78584 5.18723 14.47965M4.5 6V9.5H8M14.5 14.5L12 12V7.75"
     }))
   },
   'inbox': {
-    label: (0,external_wp_i18n_namespaceObject.__)('Inbox', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Inbox', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M19.25 13.78H14.6378C14.3016 14.9189 13.2478 15.75 12 15.75C10.7522 15.75 9.69843 14.9189 9.36219 13.78H4.75M6 19.25H18C18.6904 19.25 19.25 18.6904 19.25 18V6C19.25 5.30964 18.6904 4.75 18 4.75H6C5.30964 4.75 4.75 5.30964 4.75 6V18C4.75 18.6904 5.30964 19.25 6 19.25Z"
     }))
   },
   'rss': {
-    label: (0,external_wp_i18n_namespaceObject.__)('RSS', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('RSS', 'historylanes'),
     shape: (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("path", {
       d: "M6.25 17.75L6.25 19.25L4.75 19.25L4.75 17.75L6.25 17.75Z",
       fill: "currentColor"
@@ -815,9 +815,9 @@ const ICONS = {
 };
 
 /**
- * Renders a Milepost icon as inline SVG. Unknown names fall back to the default icon.
+ * Renders a Historylanes icon as inline SVG. Unknown names fall back to the default icon.
  */
-function MilepostIcon({
+function HistorylanesIcon({
   name
 }) {
   const icon = ICONS[name] || ICONS[DEFAULT_ICON];
@@ -827,7 +827,7 @@ function MilepostIcon({
     fill: "none",
     stroke: "currentColor",
     strokeWidth: "1.5",
-    className: "milepost-item-svg",
+    className: "historylanes-item-svg",
     "aria-hidden": "true",
     focusable: "false"
   }, icon.shape);
@@ -862,7 +862,7 @@ function safeLinkUrl(url) {
 }
 ;// ./src/settings.js
 /**
- * Global defaults from Settings → Milepost Timeline, printed by PHP as window.milepostSettings.
+ * Global defaults from Settings → Historylanes, printed by PHP as window.historylanesSettings.
  * Blocks that leave a setting empty use these in the editor preview; on the
  * frontend PHP applies the same defaults.
  */
@@ -871,22 +871,22 @@ const SETTINGS = {
   orientation: 'vertical',
   hoverEffect: 'lift',
   settingsUrl: '',
-  ...(typeof window !== 'undefined' ? window.milepostSettings : {})
+  ...(typeof window !== 'undefined' ? window.historylanesSettings : {})
 };
 const ORIENTATIONS = {
-  vertical: (0,external_wp_i18n_namespaceObject.__)('Vertical', 'milepost-timeline'),
-  horizontal: (0,external_wp_i18n_namespaceObject.__)('Horizontal', 'milepost-timeline')
+  vertical: (0,external_wp_i18n_namespaceObject.__)('Vertical', 'historylanes'),
+  horizontal: (0,external_wp_i18n_namespaceObject.__)('Horizontal', 'historylanes')
 };
 const HOVER_EFFECTS = {
-  none: (0,external_wp_i18n_namespaceObject.__)('None', 'milepost-timeline'),
-  lift: (0,external_wp_i18n_namespaceObject.__)('Lift', 'milepost-timeline'),
-  shadow: (0,external_wp_i18n_namespaceObject.__)('Shadow', 'milepost-timeline'),
-  grow: (0,external_wp_i18n_namespaceObject.__)('Grow', 'milepost-timeline'),
-  outline: (0,external_wp_i18n_namespaceObject.__)('Outline', 'milepost-timeline')
+  none: (0,external_wp_i18n_namespaceObject.__)('None', 'historylanes'),
+  lift: (0,external_wp_i18n_namespaceObject.__)('Lift', 'historylanes'),
+  shadow: (0,external_wp_i18n_namespaceObject.__)('Shadow', 'historylanes'),
+  grow: (0,external_wp_i18n_namespaceObject.__)('Grow', 'historylanes'),
+  outline: (0,external_wp_i18n_namespaceObject.__)('Outline', 'historylanes')
 };
 ;// ./src/lanes/graph.mjs
 /**
- * Milepost lanes: the graph.
+ * Historylanes lanes: the graph.
  *
  * Pure function, no WordPress imports. includes/lanes.php has a line-by-line
  * PHP port; tests/lanes-fixtures.json is run against both, so keep them in step.
@@ -1028,7 +1028,7 @@ function laneColor(lanes, i) {
   if (color && /^#[0-9a-f]{3}([0-9a-f]{3})?$/i.test(color)) {
     return color;
   }
-  return i === 0 ? 'var(--milepost-line-color, var(--milepost-default-line-color, #3858e9))' : LANE_PALETTE[(i - 1) % LANE_PALETTE.length];
+  return i === 0 ? 'var(--historylanes-line-color, var(--historylanes-default-line-color, #3858e9))' : LANE_PALETTE[(i - 1) % LANE_PALETTE.length];
 }
 
 /** True when a timeline uses the branching layout. */
@@ -1039,7 +1039,7 @@ function hasLanes(lanes) {
 
 /**
  * Editor preview of a lane row: the rail and the lane label.
- * Mirrors milepost_lanes_rail_html() and milepost_lanes_label_html() in includes/lanes.php.
+ * Mirrors historylanes_lanes_rail_html() and historylanes_lanes_label_html() in includes/lanes.php.
  */
 
 
@@ -1051,29 +1051,29 @@ function laneLabel(lanes, i) {
     return lane.label;
   }
   /* translators: %d: lane number */
-  return (0,external_wp_i18n_namespaceObject.sprintf)((0,external_wp_i18n_namespaceObject.__)('Lane %d', 'milepost-timeline'), i + 1);
+  return (0,external_wp_i18n_namespaceObject.sprintf)((0,external_wp_i18n_namespaceObject.__)('Lane %d', 'historylanes'), i + 1);
 }
 function Rail({
   row,
   lanes
 }) {
   return (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-rail",
+    className: "historylanes-rail",
     "aria-hidden": "true"
   }, row.segments.map(([lane, from, to]) => (0,external_React_namespaceObject.createElement)("span", {
     key: `l${lane}`,
-    className: `milepost-rail__line is-from-${from} is-to-${to}`,
+    className: `historylanes-rail__line is-from-${from} is-to-${to}`,
     style: {
-      '--milepost-lane': lane,
-      '--milepost-lane-color': laneColor(lanes, lane)
+      '--historylanes-lane': lane,
+      '--historylanes-lane-color': laneColor(lanes, lane)
     }
   })), row.curves.map(([from, to, color]) => (0,external_React_namespaceObject.createElement)("svg", {
     key: `c${from}-${to}`,
-    className: "milepost-rail__curve",
+    className: "historylanes-rail__curve",
     style: {
-      '--milepost-curve-start': Math.min(from, to),
-      '--milepost-curve-span': Math.abs(to - from),
-      '--milepost-lane-color': laneColor(lanes, color)
+      '--historylanes-curve-start': Math.min(from, to),
+      '--historylanes-curve-span': Math.abs(to - from),
+      '--historylanes-lane-color': laneColor(lanes, color)
     },
     viewBox: "0 0 100 100",
     preserveAspectRatio: "none",
@@ -1091,19 +1091,19 @@ function LaneLabel({
   const notes = [];
   if (row.forkFrom !== null) {
     /* translators: 1: lane name, 2: the lane it branches from */
-    notes.push((0,external_wp_i18n_namespaceObject.sprintf)((0,external_wp_i18n_namespaceObject.__)('%1$s branches from %2$s here.', 'milepost-timeline'), name, laneLabel(lanes, row.forkFrom)));
+    notes.push((0,external_wp_i18n_namespaceObject.sprintf)((0,external_wp_i18n_namespaceObject.__)('%1$s branches from %2$s here.', 'historylanes'), name, laneLabel(lanes, row.forkFrom)));
   }
   row.mergesIn.forEach(merging => {
     /* translators: 1: lane name, 2: the lane it merges into */
-    notes.push((0,external_wp_i18n_namespaceObject.sprintf)((0,external_wp_i18n_namespaceObject.__)('%1$s merges into %2$s here.', 'milepost-timeline'), laneLabel(lanes, merging), name));
+    notes.push((0,external_wp_i18n_namespaceObject.sprintf)((0,external_wp_i18n_namespaceObject.__)('%1$s merges into %2$s here.', 'historylanes'), laneLabel(lanes, merging), name));
   });
   return (0,external_React_namespaceObject.createElement)("span", {
-    className: `milepost-item-lane${show ? '' : ' milepost-sr-only'}`,
+    className: `historylanes-item-lane${show ? '' : ' historylanes-sr-only'}`,
     style: {
-      '--milepost-lane-color': laneColor(lanes, row.lane)
+      '--historylanes-lane-color': laneColor(lanes, row.lane)
     }
   }, name, notes.length > 0 && (0,external_React_namespaceObject.createElement)("span", {
-    className: "milepost-sr-only"
+    className: "historylanes-sr-only"
   }, " ", notes.join(' ')));
 }
 ;// ./src/timeline-item/edit.js
@@ -1189,17 +1189,17 @@ function Edit({
     lane,
     mergeIn
   } = attributes;
-  const lanes = context['milepost/lanes'];
-  const showLaneLabels = context['milepost/showLaneLabels'] !== false;
+  const lanes = context['historylanes/lanes'];
+  const showLaneLabels = context['historylanes/showLaneLabels'] !== false;
   const laneRow = useLaneRow(clientId, lanes);
   const blockProps = (0,external_wp_blockEditor_namespaceObject.useBlockProps)({
     style: {
-      '--milepost-item-card-bg-color': cardBackgroundColor,
-      '--milepost-item-icon-color': iconColor,
-      '--milepost-item-icon-bg-color': iconBackgroundColor,
+      '--historylanes-item-card-bg-color': cardBackgroundColor,
+      '--historylanes-item-icon-color': iconColor,
+      '--historylanes-item-icon-bg-color': iconBackgroundColor,
       ...(laneRow && {
-        '--milepost-lane': laneRow.row.lane,
-        '--milepost-lane-color': laneColor(lanes, laneRow.row.lane)
+        '--historylanes-lane': laneRow.row.lane,
+        '--historylanes-lane-color': laneColor(lanes, laneRow.row.lane)
       })
     }
   });
@@ -1227,10 +1227,10 @@ function Edit({
     });
   };
   return (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)(external_wp_blockEditor_namespaceObject.InspectorControls, null, laneRow && (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.PanelBody, {
-    title: (0,external_wp_i18n_namespaceObject.__)('Lane', 'milepost-timeline'),
+    title: (0,external_wp_i18n_namespaceObject.__)('Lane', 'historylanes'),
     initialOpen: true
   }, (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.SelectControl, {
-    label: (0,external_wp_i18n_namespaceObject.__)('Lane', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Lane', 'historylanes'),
     value: lanes[laneRow.row.lane].id,
     options: lanes.map((l, i) => ({
       label: laneLabel(lanes, i),
@@ -1241,11 +1241,11 @@ function Edit({
     }),
     __nextHasNoMarginBottom: true
   }), mergeCandidates.length > 0 && (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-merge-here"
+    className: "historylanes-merge-here"
   }, mergeCandidates.map(other => (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.CheckboxControl, {
     key: other.id,
     label: (0,external_wp_i18n_namespaceObject.sprintf)(/* translators: %s: lane name */
-    (0,external_wp_i18n_namespaceObject.__)('%s merges in here', 'milepost-timeline'), laneLabel(lanes, lanes.indexOf(other))),
+    (0,external_wp_i18n_namespaceObject.__)('%s merges in here', 'historylanes'), laneLabel(lanes, lanes.indexOf(other))),
     checked: (mergeIn || []).includes(other.id),
     onChange: checked => {
       const next = (mergeIn || []).filter(id => id !== other.id);
@@ -1258,35 +1258,35 @@ function Edit({
     },
     __nextHasNoMarginBottom: true
   })), (0,external_React_namespaceObject.createElement)("p", {
-    className: "milepost-defaults-hint"
-  }, (0,external_wp_i18n_namespaceObject.__)('Without this, a lane merges at the next item of the lane it merges into.', 'milepost-timeline')))), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.PanelBody, {
-    title: (0,external_wp_i18n_namespaceObject.__)('Timeline Item Content', 'milepost-timeline'),
+    className: "historylanes-defaults-hint"
+  }, (0,external_wp_i18n_namespaceObject.__)('Without this, a lane merges at the next item of the lane it merges into.', 'historylanes')))), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.PanelBody, {
+    title: (0,external_wp_i18n_namespaceObject.__)('Timeline Item Content', 'historylanes'),
     initialOpen: true
   }, (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.TextControl, {
-    label: (0,external_wp_i18n_namespaceObject.__)('Title', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Title', 'historylanes'),
     value: title,
     onChange: value => setAttributes({
       title: value
     }),
-    placeholder: (0,external_wp_i18n_namespaceObject.__)('Enter title...', 'milepost-timeline')
+    placeholder: (0,external_wp_i18n_namespaceObject.__)('Enter title...', 'historylanes')
   }), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.TextControl, {
-    label: (0,external_wp_i18n_namespaceObject.__)('Date', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Date', 'historylanes'),
     value: date,
     onChange: value => setAttributes({
       date: value
     }),
-    placeholder: (0,external_wp_i18n_namespaceObject.__)('Enter date...', 'milepost-timeline'),
-    help: (0,external_wp_i18n_namespaceObject.__)('e.g., January 2024', 'milepost-timeline')
+    placeholder: (0,external_wp_i18n_namespaceObject.__)('Enter date...', 'historylanes'),
+    help: (0,external_wp_i18n_namespaceObject.__)('e.g., January 2024', 'historylanes')
   }), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.TextareaControl, {
-    label: (0,external_wp_i18n_namespaceObject.__)('Description', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Description', 'historylanes'),
     value: description,
     onChange: value => setAttributes({
       description: value
     }),
-    placeholder: (0,external_wp_i18n_namespaceObject.__)('Enter description...', 'milepost-timeline'),
+    placeholder: (0,external_wp_i18n_namespaceObject.__)('Enter description...', 'historylanes'),
     rows: 4
   })), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.PanelBody, {
-    title: (0,external_wp_i18n_namespaceObject.__)('Image', 'milepost-timeline'),
+    title: (0,external_wp_i18n_namespaceObject.__)('Image', 'historylanes'),
     initialOpen: false
   }, (0,external_React_namespaceObject.createElement)(external_wp_blockEditor_namespaceObject.MediaUploadCheck, null, (0,external_React_namespaceObject.createElement)(external_wp_blockEditor_namespaceObject.MediaUpload, {
     onSelect: onSelectImage,
@@ -1297,7 +1297,7 @@ function Edit({
     }) => (0,external_React_namespaceObject.createElement)("div", null, !imageUrl && (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.Button, {
       onClick: open,
       variant: "secondary"
-    }, (0,external_wp_i18n_namespaceObject.__)('Select Image', 'milepost-timeline')), imageUrl && (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("img", {
+    }, (0,external_wp_i18n_namespaceObject.__)('Select Image', 'historylanes')), imageUrl && (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("img", {
       src: imageUrl,
       alt: imageAlt || '',
       style: {
@@ -1310,46 +1310,46 @@ function Edit({
       style: {
         marginRight: '10px'
       }
-    }, (0,external_wp_i18n_namespaceObject.__)('Replace Image', 'milepost-timeline')), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.Button, {
+    }, (0,external_wp_i18n_namespaceObject.__)('Replace Image', 'historylanes')), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.Button, {
       onClick: onRemoveImage,
       variant: "link",
       isDestructive: true
-    }, (0,external_wp_i18n_namespaceObject.__)('Remove Image', 'milepost-timeline'))))
+    }, (0,external_wp_i18n_namespaceObject.__)('Remove Image', 'historylanes'))))
   }))), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.PanelBody, {
-    title: (0,external_wp_i18n_namespaceObject.__)('Link', 'milepost-timeline'),
+    title: (0,external_wp_i18n_namespaceObject.__)('Link', 'historylanes'),
     initialOpen: false
   }, (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.TextControl, {
-    label: (0,external_wp_i18n_namespaceObject.__)('Link URL', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Link URL', 'historylanes'),
     value: linkUrl,
     onChange: value => setAttributes({
       linkUrl: value
     }),
-    placeholder: (0,external_wp_i18n_namespaceObject.__)('https://...', 'milepost-timeline'),
+    placeholder: (0,external_wp_i18n_namespaceObject.__)('https://...', 'historylanes'),
     type: "url",
-    help: linkUrl && !safeLinkUrl(linkUrl) ? (0,external_wp_i18n_namespaceObject.__)('This link is not shown: use an http, https, mailto or tel link.', 'milepost-timeline') : undefined
+    help: linkUrl && !safeLinkUrl(linkUrl) ? (0,external_wp_i18n_namespaceObject.__)('This link is not shown: use an http, https, mailto or tel link.', 'historylanes') : undefined
   }), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.TextControl, {
-    label: (0,external_wp_i18n_namespaceObject.__)('Link Text', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Link Text', 'historylanes'),
     value: linkText,
     onChange: value => setAttributes({
       linkText: value
     }),
-    placeholder: (0,external_wp_i18n_namespaceObject.__)('Read more', 'milepost-timeline')
+    placeholder: (0,external_wp_i18n_namespaceObject.__)('Read more', 'historylanes')
   })), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.PanelBody, {
-    title: (0,external_wp_i18n_namespaceObject.__)('Icon', 'milepost-timeline'),
+    title: (0,external_wp_i18n_namespaceObject.__)('Icon', 'historylanes'),
     initialOpen: false
   }, (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.BaseControl, {
-    id: "milepost-icon-picker",
-    label: (0,external_wp_i18n_namespaceObject.__)('Icon', 'milepost-timeline'),
-    help: (0,external_wp_i18n_namespaceObject.__)('Pick an icon, or enter an emoji below to use instead.', 'milepost-timeline')
+    id: "historylanes-icon-picker",
+    label: (0,external_wp_i18n_namespaceObject.__)('Icon', 'historylanes'),
+    help: (0,external_wp_i18n_namespaceObject.__)('Pick an icon, or enter an emoji below to use instead.', 'historylanes')
   }, (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-icon-picker",
+    className: "historylanes-icon-picker",
     role: "listbox",
-    "aria-label": (0,external_wp_i18n_namespaceObject.__)('Icon', 'milepost-timeline')
+    "aria-label": (0,external_wp_i18n_namespaceObject.__)('Icon', 'historylanes')
   }, Object.entries(ICONS).map(([name, {
     label
   }]) => (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.Button, {
     key: name,
-    className: "milepost-icon-picker__option",
+    className: "historylanes-icon-picker__option",
     isPressed: icon === name,
     onClick: () => setAttributes({
       icon: name
@@ -1358,17 +1358,17 @@ function Edit({
     showTooltip: true,
     role: "option",
     "aria-selected": icon === name
-  }, (0,external_React_namespaceObject.createElement)(MilepostIcon, {
+  }, (0,external_React_namespaceObject.createElement)(HistorylanesIcon, {
     name: name
   }))))), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.TextControl, {
-    label: (0,external_wp_i18n_namespaceObject.__)('Custom Emoji', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Custom Emoji', 'historylanes'),
     value: customEmoji,
     onChange: value => setAttributes({
       customEmoji: value
     }),
-    placeholder: (0,external_wp_i18n_namespaceObject.__)('e.g., 🚀 🎉 ⭐ 💡', 'milepost-timeline'),
-    help: (0,external_wp_i18n_namespaceObject.__)('Enter any emoji to override the selected icon', 'milepost-timeline')
-  }), (0,external_React_namespaceObject.createElement)("p", null, (0,external_React_namespaceObject.createElement)("strong", null, (0,external_wp_i18n_namespaceObject.__)('Icon Color', 'milepost-timeline'))), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ColorPalette, {
+    placeholder: (0,external_wp_i18n_namespaceObject.__)('e.g., 🚀 🎉 ⭐ 💡', 'historylanes'),
+    help: (0,external_wp_i18n_namespaceObject.__)('Enter any emoji to override the selected icon', 'historylanes')
+  }), (0,external_React_namespaceObject.createElement)("p", null, (0,external_React_namespaceObject.createElement)("strong", null, (0,external_wp_i18n_namespaceObject.__)('Icon Color', 'historylanes'))), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ColorPalette, {
     value: iconColor,
     onChange: value => setAttributes({
       iconColor: value || undefined
@@ -1377,53 +1377,53 @@ function Edit({
     style: {
       marginTop: '20px'
     }
-  }, (0,external_React_namespaceObject.createElement)("strong", null, (0,external_wp_i18n_namespaceObject.__)('Icon Background Color', 'milepost-timeline'))), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ColorPalette, {
+  }, (0,external_React_namespaceObject.createElement)("strong", null, (0,external_wp_i18n_namespaceObject.__)('Icon Background Color', 'historylanes'))), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ColorPalette, {
     value: iconBackgroundColor,
     onChange: value => setAttributes({
       iconBackgroundColor: value || undefined
     })
   })), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.PanelBody, {
-    title: (0,external_wp_i18n_namespaceObject.__)('Card Colors', 'milepost-timeline'),
+    title: (0,external_wp_i18n_namespaceObject.__)('Card Colors', 'historylanes'),
     initialOpen: false
-  }, (0,external_React_namespaceObject.createElement)("p", null, (0,external_React_namespaceObject.createElement)("strong", null, (0,external_wp_i18n_namespaceObject.__)('Card Background Color', 'milepost-timeline'))), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ColorPalette, {
+  }, (0,external_React_namespaceObject.createElement)("p", null, (0,external_React_namespaceObject.createElement)("strong", null, (0,external_wp_i18n_namespaceObject.__)('Card Background Color', 'historylanes'))), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ColorPalette, {
     value: cardBackgroundColor,
     onChange: value => setAttributes({
       cardBackgroundColor: value
     })
   }), (0,external_React_namespaceObject.createElement)("p", {
-    className: "milepost-defaults-hint"
-  }, (0,external_wp_i18n_namespaceObject.__)('Clear a color to use the site-wide default.', 'milepost-timeline'), ' ', SETTINGS.settingsUrl && (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ExternalLink, {
+    className: "historylanes-defaults-hint"
+  }, (0,external_wp_i18n_namespaceObject.__)('Clear a color to use the site-wide default.', 'historylanes'), ' ', SETTINGS.settingsUrl && (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ExternalLink, {
     href: SETTINGS.settingsUrl
-  }, (0,external_wp_i18n_namespaceObject.__)('Settings → Milepost Timeline', 'milepost-timeline'))))), (0,external_React_namespaceObject.createElement)("div", {
+  }, (0,external_wp_i18n_namespaceObject.__)('Settings → Historylanes', 'historylanes'))))), (0,external_React_namespaceObject.createElement)("div", {
     ...blockProps
   }, laneRow && (0,external_React_namespaceObject.createElement)(Rail, {
     row: laneRow.row,
     lanes: lanes
   }), (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-item-icon"
+    className: "historylanes-item-icon"
   }, customEmoji ? (0,external_React_namespaceObject.createElement)("span", {
-    className: "milepost-item-emoji"
-  }, customEmoji) : (0,external_React_namespaceObject.createElement)(MilepostIcon, {
+    className: "historylanes-item-emoji"
+  }, customEmoji) : (0,external_React_namespaceObject.createElement)(HistorylanesIcon, {
     name: icon
   })), (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-item-card"
+    className: "historylanes-item-card"
   }, laneRow && (0,external_React_namespaceObject.createElement)(LaneLabel, {
     row: laneRow.row,
     lanes: lanes,
     show: showLaneLabels
   }), date && (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-item-date"
+    className: "historylanes-item-date"
   }, date), title && (0,external_React_namespaceObject.createElement)("h3", {
-    className: "milepost-item-title"
+    className: "historylanes-item-title"
   }, title), imageUrl && (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-item-image"
+    className: "historylanes-item-image"
   }, (0,external_React_namespaceObject.createElement)("img", {
     src: imageUrl,
     alt: imageAlt || ''
   })), description && (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-item-description"
+    className: "historylanes-item-description"
   }, description), safeLinkUrl(linkUrl) && linkText && (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-item-link"
+    className: "historylanes-item-link"
   }, (0,external_React_namespaceObject.createElement)("a", {
     href: safeLinkUrl(linkUrl),
     target: "_blank",
@@ -1454,34 +1454,34 @@ function save({
   } = attributes;
   const blockProps = external_wp_blockEditor_namespaceObject.useBlockProps.save({
     style: {
-      '--milepost-item-card-bg-color': cardBackgroundColor,
-      '--milepost-item-icon-color': iconColor,
-      '--milepost-item-icon-bg-color': iconBackgroundColor
+      '--historylanes-item-card-bg-color': cardBackgroundColor,
+      '--historylanes-item-icon-color': iconColor,
+      '--historylanes-item-icon-bg-color': iconBackgroundColor
     }
   });
   return (0,external_React_namespaceObject.createElement)("div", {
     ...blockProps
   }, (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-item-icon"
+    className: "historylanes-item-icon"
   }, customEmoji ? (0,external_React_namespaceObject.createElement)("span", {
-    className: "milepost-item-emoji"
-  }, customEmoji) : (0,external_React_namespaceObject.createElement)(MilepostIcon, {
+    className: "historylanes-item-emoji"
+  }, customEmoji) : (0,external_React_namespaceObject.createElement)(HistorylanesIcon, {
     name: icon
   })), (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-item-card"
+    className: "historylanes-item-card"
   }, date && (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-item-date"
+    className: "historylanes-item-date"
   }, date), title && (0,external_React_namespaceObject.createElement)("h3", {
-    className: "milepost-item-title"
+    className: "historylanes-item-title"
   }, title), imageUrl && (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-item-image"
+    className: "historylanes-item-image"
   }, (0,external_React_namespaceObject.createElement)("img", {
     src: imageUrl,
     alt: imageAlt || ''
   })), description && (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-item-description"
+    className: "historylanes-item-description"
   }, description), safeLinkUrl(linkUrl) && linkText && (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-item-link"
+    className: "historylanes-item-link"
   }, (0,external_React_namespaceObject.createElement)("a", {
     href: safeLinkUrl(linkUrl),
     target: "_blank",
@@ -1496,7 +1496,7 @@ function save({
 /**
  * v1 (before global settings): icon colours always saved, with defaults of
  * #ffffff and #3858e9. Migration drops those defaults so the item follows
- * Settings → Milepost Timeline. Colours picked by hand are kept.
+ * Settings → Historylanes. Colours picked by hand are kept.
  */
 const OLD_DEFAULTS = {
   iconColor: '#ffffff',
@@ -1589,34 +1589,34 @@ const v1 = {
     } = attributes;
     const blockProps = external_wp_blockEditor_namespaceObject.useBlockProps.save({
       style: {
-        '--milepost-item-card-bg-color': cardBackgroundColor,
-        '--milepost-item-icon-color': iconColor,
-        '--milepost-item-icon-bg-color': iconBackgroundColor
+        '--historylanes-item-card-bg-color': cardBackgroundColor,
+        '--historylanes-item-icon-color': iconColor,
+        '--historylanes-item-icon-bg-color': iconBackgroundColor
       }
     });
     return (0,external_React_namespaceObject.createElement)("div", {
       ...blockProps
     }, (0,external_React_namespaceObject.createElement)("div", {
-      className: "milepost-item-icon"
+      className: "historylanes-item-icon"
     }, customEmoji ? (0,external_React_namespaceObject.createElement)("span", {
-      className: "milepost-item-emoji"
-    }, customEmoji) : (0,external_React_namespaceObject.createElement)(MilepostIcon, {
+      className: "historylanes-item-emoji"
+    }, customEmoji) : (0,external_React_namespaceObject.createElement)(HistorylanesIcon, {
       name: icon
     })), (0,external_React_namespaceObject.createElement)("div", {
-      className: "milepost-item-card"
+      className: "historylanes-item-card"
     }, date && (0,external_React_namespaceObject.createElement)("div", {
-      className: "milepost-item-date"
+      className: "historylanes-item-date"
     }, date), title && (0,external_React_namespaceObject.createElement)("h3", {
-      className: "milepost-item-title"
+      className: "historylanes-item-title"
     }, title), imageUrl && (0,external_React_namespaceObject.createElement)("div", {
-      className: "milepost-item-image"
+      className: "historylanes-item-image"
     }, (0,external_React_namespaceObject.createElement)("img", {
       src: imageUrl,
       alt: imageAlt || ''
     })), description && (0,external_React_namespaceObject.createElement)("div", {
-      className: "milepost-item-description"
+      className: "historylanes-item-description"
     }, description), linkUrl && linkText && (0,external_React_namespaceObject.createElement)("div", {
-      className: "milepost-item-link"
+      className: "historylanes-item-link"
     }, (0,external_React_namespaceObject.createElement)("a", {
       href: linkUrl,
       target: "_blank",
@@ -1626,7 +1626,7 @@ const v1 = {
 };
 /* harmony default export */ const deprecated = ([v1]);
 ;// ./src/timeline-item/block.json
-const block_namespaceObject = /*#__PURE__*/JSON.parse('{"$schema":"https://schemas.wp.org/trunk/block.json","apiVersion":3,"name":"milepost/timeline-item","version":"1.0.0","title":"Timeline Item","category":"design","parent":["milepost/timeline"],"icon":"marker","description":"A single item in the timeline.","keywords":["timeline","event","milestone"],"textdomain":"milepost-timeline","attributes":{"title":{"type":"string","default":""},"date":{"type":"string","default":""},"description":{"type":"string","default":""},"imageUrl":{"type":"string","default":""},"imageAlt":{"type":"string","default":""},"imageId":{"type":"number"},"linkUrl":{"type":"string","default":""},"linkText":{"type":"string","default":""},"icon":{"type":"string","default":"map-marker"},"customEmoji":{"type":"string","default":""},"iconColor":{"type":"string"},"iconBackgroundColor":{"type":"string"},"cardBackgroundColor":{"type":"string"},"lane":{"type":"string"},"mergeIn":{"type":"array","items":{"type":"string"}}},"usesContext":["milepost/lanes","milepost/showLaneLabels"],"supports":{"html":false,"reusable":false},"editorScript":"file:./index.js","editorStyle":"file:./index.css","style":"file:./style-index.css"}');
+const block_namespaceObject = /*#__PURE__*/JSON.parse('{"$schema":"https://schemas.wp.org/trunk/block.json","apiVersion":3,"name":"historylanes/timeline-item","version":"1.0.0","title":"Timeline Item","category":"design","parent":["historylanes/timeline"],"icon":"marker","description":"A single item in the timeline.","keywords":["timeline","event","milestone"],"textdomain":"historylanes","attributes":{"title":{"type":"string","default":""},"date":{"type":"string","default":""},"description":{"type":"string","default":""},"imageUrl":{"type":"string","default":""},"imageAlt":{"type":"string","default":""},"imageId":{"type":"number"},"linkUrl":{"type":"string","default":""},"linkText":{"type":"string","default":""},"icon":{"type":"string","default":"map-marker"},"customEmoji":{"type":"string","default":""},"iconColor":{"type":"string"},"iconBackgroundColor":{"type":"string"},"cardBackgroundColor":{"type":"string"},"lane":{"type":"string"},"mergeIn":{"type":"array","items":{"type":"string"}}},"usesContext":["historylanes/lanes","historylanes/showLaneLabels"],"supports":{"html":false,"reusable":false},"editorScript":"file:./index.js","editorStyle":"file:./index.css","style":"file:./style-index.css"}');
 ;// ./src/timeline-item/index.js
 
 
@@ -1752,7 +1752,7 @@ const block_namespaceObject = /*#__PURE__*/JSON.parse('{"$schema":"https://schem
 /******/ 			return __webpack_require__.O(result);
 /******/ 		}
 /******/ 		
-/******/ 		const chunkLoadingGlobal = Array.isArray(globalThis["webpackChunkmilepost_timeline"]) ? globalThis["webpackChunkmilepost_timeline"] : (globalThis["webpackChunkmilepost_timeline"] = []);
+/******/ 		const chunkLoadingGlobal = Array.isArray(globalThis["webpackChunkhistorylanes"]) ? globalThis["webpackChunkhistorylanes"] : (globalThis["webpackChunkhistorylanes"] = []);
 /******/ 		chunkLoadingGlobal.forEach(webpackJsonpCallback.bind(null, 0));
 /******/ 		chunkLoadingGlobal.push = webpackJsonpCallback.bind(null, chunkLoadingGlobal.push.bind(chunkLoadingGlobal));
 /******/ 	})();

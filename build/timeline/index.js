@@ -18,7 +18,7 @@ const external_wp_blockEditor_namespaceObject = window["wp"]["blockEditor"];
 const external_wp_components_namespaceObject = window["wp"]["components"];
 ;// ./src/settings.js
 /**
- * Global defaults from Settings → Milepost Timeline, printed by PHP as window.milepostSettings.
+ * Global defaults from Settings → Historylanes, printed by PHP as window.historylanesSettings.
  * Blocks that leave a setting empty use these in the editor preview; on the
  * frontend PHP applies the same defaults.
  */
@@ -27,22 +27,22 @@ const SETTINGS = {
   orientation: 'vertical',
   hoverEffect: 'lift',
   settingsUrl: '',
-  ...(typeof window !== 'undefined' ? window.milepostSettings : {})
+  ...(typeof window !== 'undefined' ? window.historylanesSettings : {})
 };
 const ORIENTATIONS = {
-  vertical: (0,external_wp_i18n_namespaceObject.__)('Vertical', 'milepost-timeline'),
-  horizontal: (0,external_wp_i18n_namespaceObject.__)('Horizontal', 'milepost-timeline')
+  vertical: (0,external_wp_i18n_namespaceObject.__)('Vertical', 'historylanes'),
+  horizontal: (0,external_wp_i18n_namespaceObject.__)('Horizontal', 'historylanes')
 };
 const HOVER_EFFECTS = {
-  none: (0,external_wp_i18n_namespaceObject.__)('None', 'milepost-timeline'),
-  lift: (0,external_wp_i18n_namespaceObject.__)('Lift', 'milepost-timeline'),
-  shadow: (0,external_wp_i18n_namespaceObject.__)('Shadow', 'milepost-timeline'),
-  grow: (0,external_wp_i18n_namespaceObject.__)('Grow', 'milepost-timeline'),
-  outline: (0,external_wp_i18n_namespaceObject.__)('Outline', 'milepost-timeline')
+  none: (0,external_wp_i18n_namespaceObject.__)('None', 'historylanes'),
+  lift: (0,external_wp_i18n_namespaceObject.__)('Lift', 'historylanes'),
+  shadow: (0,external_wp_i18n_namespaceObject.__)('Shadow', 'historylanes'),
+  grow: (0,external_wp_i18n_namespaceObject.__)('Grow', 'historylanes'),
+  outline: (0,external_wp_i18n_namespaceObject.__)('Outline', 'historylanes')
 };
 ;// ./src/lanes/graph.mjs
 /**
- * Milepost lanes: the graph.
+ * Historylanes lanes: the graph.
  *
  * Pure function, no WordPress imports. includes/lanes.php has a line-by-line
  * PHP port; tests/lanes-fixtures.json is run against both, so keep them in step.
@@ -184,7 +184,7 @@ function laneColor(lanes, i) {
   if (color && /^#[0-9a-f]{3}([0-9a-f]{3})?$/i.test(color)) {
     return color;
   }
-  return i === 0 ? 'var(--milepost-line-color, var(--milepost-default-line-color, #3858e9))' : LANE_PALETTE[(i - 1) % LANE_PALETTE.length];
+  return i === 0 ? 'var(--historylanes-line-color, var(--historylanes-default-line-color, #3858e9))' : LANE_PALETTE[(i - 1) % LANE_PALETTE.length];
 }
 
 /** True when a timeline uses the branching layout. */
@@ -206,7 +206,7 @@ function timelineClasses({
   lanes
 }) {
   const branching = hasLanes(lanes);
-  return [branching && 'milepost-has-lanes', !branching && orientation && `milepost-orientation-${orientation}`, hoverEffect && `milepost-hover-${hoverEffect}`].filter(Boolean).join(' ');
+  return [branching && 'historylanes-has-lanes', !branching && orientation && `historylanes-orientation-${orientation}`, hoverEffect && `historylanes-hover-${hoverEffect}`].filter(Boolean).join(' ');
 }
 function save({
   attributes
@@ -220,10 +220,10 @@ function save({
   const blockProps = external_wp_blockEditor_namespaceObject.useBlockProps.save({
     className: timelineClasses(attributes) || undefined,
     style: {
-      '--milepost-line-color': lineColor,
-      '--milepost-background-color': backgroundColor,
-      '--milepost-item-spacing': `${itemSpacing}px`,
-      '--milepost-lane-count': hasLanes(lanes) ? lanes.length : undefined
+      '--historylanes-line-color': lineColor,
+      '--historylanes-background-color': backgroundColor,
+      '--historylanes-item-spacing': `${itemSpacing}px`,
+      '--historylanes-lane-count': hasLanes(lanes) ? lanes.length : undefined
     }
   });
   return (0,external_React_namespaceObject.createElement)("div", {
@@ -242,7 +242,7 @@ const external_wp_data_namespaceObject = window["wp"]["data"];
 
 /**
  * Editor preview of a lane row: the rail and the lane label.
- * Mirrors milepost_lanes_rail_html() and milepost_lanes_label_html() in includes/lanes.php.
+ * Mirrors historylanes_lanes_rail_html() and historylanes_lanes_label_html() in includes/lanes.php.
  */
 
 
@@ -254,29 +254,29 @@ function laneLabel(lanes, i) {
     return lane.label;
   }
   /* translators: %d: lane number */
-  return (0,external_wp_i18n_namespaceObject.sprintf)((0,external_wp_i18n_namespaceObject.__)('Lane %d', 'milepost-timeline'), i + 1);
+  return (0,external_wp_i18n_namespaceObject.sprintf)((0,external_wp_i18n_namespaceObject.__)('Lane %d', 'historylanes'), i + 1);
 }
 function Rail({
   row,
   lanes
 }) {
   return createElement("div", {
-    className: "milepost-rail",
+    className: "historylanes-rail",
     "aria-hidden": "true"
   }, row.segments.map(([lane, from, to]) => createElement("span", {
     key: `l${lane}`,
-    className: `milepost-rail__line is-from-${from} is-to-${to}`,
+    className: `historylanes-rail__line is-from-${from} is-to-${to}`,
     style: {
-      '--milepost-lane': lane,
-      '--milepost-lane-color': Rail_laneColor(lanes, lane)
+      '--historylanes-lane': lane,
+      '--historylanes-lane-color': Rail_laneColor(lanes, lane)
     }
   })), row.curves.map(([from, to, color]) => createElement("svg", {
     key: `c${from}-${to}`,
-    className: "milepost-rail__curve",
+    className: "historylanes-rail__curve",
     style: {
-      '--milepost-curve-start': Math.min(from, to),
-      '--milepost-curve-span': Math.abs(to - from),
-      '--milepost-lane-color': Rail_laneColor(lanes, color)
+      '--historylanes-curve-start': Math.min(from, to),
+      '--historylanes-curve-span': Math.abs(to - from),
+      '--historylanes-lane-color': Rail_laneColor(lanes, color)
     },
     viewBox: "0 0 100 100",
     preserveAspectRatio: "none",
@@ -294,19 +294,19 @@ function LaneLabel({
   const notes = [];
   if (row.forkFrom !== null) {
     /* translators: 1: lane name, 2: the lane it branches from */
-    notes.push(sprintf(__('%1$s branches from %2$s here.', 'milepost-timeline'), name, laneLabel(lanes, row.forkFrom)));
+    notes.push(sprintf(__('%1$s branches from %2$s here.', 'historylanes'), name, laneLabel(lanes, row.forkFrom)));
   }
   row.mergesIn.forEach(merging => {
     /* translators: 1: lane name, 2: the lane it merges into */
-    notes.push(sprintf(__('%1$s merges into %2$s here.', 'milepost-timeline'), laneLabel(lanes, merging), name));
+    notes.push(sprintf(__('%1$s merges into %2$s here.', 'historylanes'), laneLabel(lanes, merging), name));
   });
   return createElement("span", {
-    className: `milepost-item-lane${show ? '' : ' milepost-sr-only'}`,
+    className: `historylanes-item-lane${show ? '' : ' historylanes-sr-only'}`,
     style: {
-      '--milepost-lane-color': Rail_laneColor(lanes, row.lane)
+      '--historylanes-lane-color': Rail_laneColor(lanes, row.lane)
     }
   }, name, notes.length > 0 && createElement("span", {
-    className: "milepost-sr-only"
+    className: "historylanes-sr-only"
   }, " ", notes.join(' ')));
 }
 ;// ./src/lanes/LanesPanel.js
@@ -360,11 +360,11 @@ function LanesPanel({
   const addLanes = () => {
     const main = {
       id: newId(list),
-      label: (0,external_wp_i18n_namespaceObject.__)('Main', 'milepost-timeline')
+      label: (0,external_wp_i18n_namespaceObject.__)('Main', 'historylanes')
     };
     const branch = {
       id: newId([main]),
-      label: (0,external_wp_i18n_namespaceObject.__)('Branch', 'milepost-timeline'),
+      label: (0,external_wp_i18n_namespaceObject.__)('Branch', 'historylanes'),
       from: main.id,
       into: main.id
     };
@@ -374,12 +374,12 @@ function LanesPanel({
     /* translators: %d: lane number */
     setLanes([...list, {
       id: newId(list),
-      label: (0,external_wp_i18n_namespaceObject.sprintf)((0,external_wp_i18n_namespaceObject.__)('Lane %d', 'milepost-timeline'), list.length + 1)
+      label: (0,external_wp_i18n_namespaceObject.sprintf)((0,external_wp_i18n_namespaceObject.__)('Lane %d', 'historylanes'), list.length + 1)
     }]);
   };
   const removeAll = () => {
     // eslint-disable-next-line no-alert
-    if (!window.confirm((0,external_wp_i18n_namespaceObject.__)('Remove all lanes? The timeline goes back to a single line. Your items are kept.', 'milepost-timeline'))) {
+    if (!window.confirm((0,external_wp_i18n_namespaceObject.__)('Remove all lanes? The timeline goes back to a single line. Your items are kept.', 'historylanes'))) {
       return;
     }
     updateBlockAttributes(blocks.map(b => b.clientId), {
@@ -400,7 +400,7 @@ function LanesPanel({
     const used = blocks.filter(b => (b.attributes.lane || list[0].id) === gone.id);
     if (used.length) {
       const message = (0,external_wp_i18n_namespaceObject.sprintf)(/* translators: 1: lane being removed, 2: lane its items move to */
-      (0,external_wp_i18n_namespaceObject.__)('Remove “%1$s”? Its items move to “%2$s”.', 'milepost-timeline'), laneLabel(list, i), laneLabel(rest, 0));
+      (0,external_wp_i18n_namespaceObject.__)('Remove “%1$s”? Its items move to “%2$s”.', 'historylanes'), laneLabel(list, i), laneLabel(rest, 0));
       // eslint-disable-next-line no-alert
       if (!window.confirm(message)) {
         return;
@@ -419,28 +419,28 @@ function LanesPanel({
     })));
   };
   const linkOptions = i => [{
-    label: (0,external_wp_i18n_namespaceObject.__)('None', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('None', 'historylanes'),
     value: ''
   }, ...list.filter((_, j) => j !== i).map(lane => ({
     label: laneLabel(list, list.indexOf(lane)),
     value: lane.id
   }))];
   const warningText = ([type, lane, other]) => type === 'fork' ? (0,external_wp_i18n_namespaceObject.sprintf)(/* translators: 1: lane name, 2: the lane it should branch from */
-  (0,external_wp_i18n_namespaceObject.__)('%1$s branches from %2$s, but %2$s’s line isn’t running at %1$s’s first item. %1$s starts on its own.', 'milepost-timeline'), laneLabel(list, lane), laneLabel(list, other)) : (0,external_wp_i18n_namespaceObject.sprintf)(/* translators: 1: lane name, 2: the lane it should merge into */
-  (0,external_wp_i18n_namespaceObject.__)('%1$s merges into %2$s, but %2$s has no items after %1$s’s last item. %1$s ends on its own.', 'milepost-timeline'), laneLabel(list, lane), laneLabel(list, other));
+  (0,external_wp_i18n_namespaceObject.__)('%1$s branches from %2$s, but %2$s’s line isn’t running at %1$s’s first item. %1$s starts on its own.', 'historylanes'), laneLabel(list, lane), laneLabel(list, other)) : (0,external_wp_i18n_namespaceObject.sprintf)(/* translators: 1: lane name, 2: the lane it should merge into */
+  (0,external_wp_i18n_namespaceObject.__)('%1$s merges into %2$s, but %2$s has no items after %1$s’s last item. %1$s ends on its own.', 'historylanes'), laneLabel(list, lane), laneLabel(list, other));
   return (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.PanelBody, {
-    title: (0,external_wp_i18n_namespaceObject.__)('Lanes', 'milepost-timeline'),
+    title: (0,external_wp_i18n_namespaceObject.__)('Lanes', 'historylanes'),
     initialOpen: branching
-  }, !branching && (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("p", null, (0,external_wp_i18n_namespaceObject.__)('Split the line into lanes that branch off and merge back: a company and its offices, two people’s stories, parallel workstreams.', 'milepost-timeline')), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.Button, {
+  }, !branching && (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("p", null, (0,external_wp_i18n_namespaceObject.__)('Split the line into lanes that branch off and merge back: a company and its offices, two people’s stories, parallel workstreams.', 'historylanes')), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.Button, {
     variant: "secondary",
     onClick: addLanes
-  }, (0,external_wp_i18n_namespaceObject.__)('Add lanes', 'milepost-timeline'))), branching && (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("p", {
-    className: "milepost-lanes-note"
-  }, (0,external_wp_i18n_namespaceObject.__)('Timelines with lanes use the vertical branching layout.', 'milepost-timeline')), list.map((lane, i) => (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-lane-settings",
+  }, (0,external_wp_i18n_namespaceObject.__)('Add lanes', 'historylanes'))), branching && (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)("p", {
+    className: "historylanes-lanes-note"
+  }, (0,external_wp_i18n_namespaceObject.__)('Timelines with lanes use the vertical branching layout.', 'historylanes')), list.map((lane, i) => (0,external_React_namespaceObject.createElement)("div", {
+    className: "historylanes-lane-settings",
     key: lane.id
   }, (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-lane-settings__head"
+    className: "historylanes-lane-settings__head"
   }, (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.Dropdown, {
     popoverProps: {
       placement: 'left-start'
@@ -449,17 +449,17 @@ function LanesPanel({
       isOpen,
       onToggle
     }) => (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.Button, {
-      className: "milepost-lane-swatch",
+      className: "historylanes-lane-swatch",
       style: {
         background: laneColor(list, i)
       },
       onClick: onToggle,
       "aria-expanded": isOpen,
       label: (0,external_wp_i18n_namespaceObject.sprintf)(/* translators: %s: lane name */
-      (0,external_wp_i18n_namespaceObject.__)('Color of %s', 'milepost-timeline'), laneLabel(list, i))
+      (0,external_wp_i18n_namespaceObject.__)('Color of %s', 'historylanes'), laneLabel(list, i))
     }),
     renderContent: () => (0,external_React_namespaceObject.createElement)("div", {
-      className: "milepost-lane-color-popover"
+      className: "historylanes-lane-color-popover"
     }, (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ColorPalette, {
       value: lane.color,
       onChange: color => update(i, {
@@ -467,8 +467,8 @@ function LanesPanel({
       })
     }))
   }), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.TextControl, {
-    className: "milepost-lane-settings__name",
-    label: (0,external_wp_i18n_namespaceObject.__)('Lane name', 'milepost-timeline'),
+    className: "historylanes-lane-settings__name",
+    label: (0,external_wp_i18n_namespaceObject.__)('Lane name', 'historylanes'),
     hideLabelFromVision: true,
     value: lane.label || '',
     onChange: label => update(i, {
@@ -478,24 +478,24 @@ function LanesPanel({
   }), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.Button, {
     size: "small",
     icon: "arrow-up-alt2",
-    label: (0,external_wp_i18n_namespaceObject.__)('Move up', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Move up', 'historylanes'),
     disabled: i === 0,
     onClick: () => move(i, -1)
   }), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.Button, {
     size: "small",
     icon: "arrow-down-alt2",
-    label: (0,external_wp_i18n_namespaceObject.__)('Move down', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Move down', 'historylanes'),
     disabled: i === list.length - 1,
     onClick: () => move(i, 1)
   }), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.Button, {
     size: "small",
     icon: "no-alt",
-    label: (0,external_wp_i18n_namespaceObject.__)('Remove lane', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Remove lane', 'historylanes'),
     onClick: () => removeLane(i)
   })), (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-lane-settings__links"
+    className: "historylanes-lane-settings__links"
   }, (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.SelectControl, {
-    label: (0,external_wp_i18n_namespaceObject.__)('Branches from', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Branches from', 'historylanes'),
     value: lane.from || '',
     options: linkOptions(i),
     onChange: from => update(i, {
@@ -503,7 +503,7 @@ function LanesPanel({
     }),
     __nextHasNoMarginBottom: true
   }), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.SelectControl, {
-    label: (0,external_wp_i18n_namespaceObject.__)('Merges into', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Merges into', 'historylanes'),
     value: lane.into || '',
     options: linkOptions(i),
     onChange: into => update(i, {
@@ -511,34 +511,34 @@ function LanesPanel({
     }),
     __nextHasNoMarginBottom: true
   })))), (0,external_React_namespaceObject.createElement)("div", {
-    className: "milepost-lanes-actions"
+    className: "historylanes-lanes-actions"
   }, (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.Button, {
     variant: "secondary",
     onClick: addLane,
     disabled: list.length >= (/* inlined export .MAX_LANES */4)
-  }, (0,external_wp_i18n_namespaceObject.__)('Add lane', 'milepost-timeline')), (0,external_React_namespaceObject.createElement)("span", {
-    className: "milepost-lanes-count"
+  }, (0,external_wp_i18n_namespaceObject.__)('Add lane', 'historylanes')), (0,external_React_namespaceObject.createElement)("span", {
+    className: "historylanes-lanes-count"
   }, (0,external_wp_i18n_namespaceObject.sprintf)(/* translators: 1: number of lanes, 2: maximum */
-  (0,external_wp_i18n_namespaceObject.__)('%1$d of %2$d', 'milepost-timeline'), list.length, (/* inlined export .MAX_LANES */4)))), warnings.map(w => (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.Notice, {
+  (0,external_wp_i18n_namespaceObject.__)('%1$d of %2$d', 'historylanes'), list.length, (/* inlined export .MAX_LANES */4)))), warnings.map(w => (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.Notice, {
     key: w.join('-'),
     status: "warning",
     isDismissible: false,
-    className: "milepost-lanes-warning"
+    className: "historylanes-lanes-warning"
   }, warningText(w))), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ToggleControl, {
-    label: (0,external_wp_i18n_namespaceObject.__)('Show lane names on cards', 'milepost-timeline'),
-    help: (0,external_wp_i18n_namespaceObject.__)('Hidden names are still read out by screen readers.', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Show lane names on cards', 'historylanes'),
+    help: (0,external_wp_i18n_namespaceObject.__)('Hidden names are still read out by screen readers.', 'historylanes'),
     checked: showLaneLabels !== false,
     onChange: value => setAttributes({
       showLaneLabels: value
     }),
     __nextHasNoMarginBottom: true
   }), (0,external_React_namespaceObject.createElement)("p", {
-    className: "milepost-lanes-help"
-  }, (0,external_wp_i18n_namespaceObject.__)('Pick each item’s lane in its own settings. Items are rows in time order. A lane merges at the next item of the lane it merges into, unless a later item says “merges in here”.', 'milepost-timeline')), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.Button, {
+    className: "historylanes-lanes-help"
+  }, (0,external_wp_i18n_namespaceObject.__)('Pick each item’s lane in its own settings. Items are rows in time order. A lane merges at the next item of the lane it merges into, unless a later item says “merges in here”.', 'historylanes')), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.Button, {
     variant: "link",
     isDestructive: true,
     onClick: removeAll
-  }, (0,external_wp_i18n_namespaceObject.__)('Remove lanes', 'milepost-timeline'))));
+  }, (0,external_wp_i18n_namespaceObject.__)('Remove lanes', 'historylanes'))));
 }
 ;// ./src/timeline/edit.js
 
@@ -551,11 +551,11 @@ function LanesPanel({
 
 
 
-const ALLOWED_BLOCKS = ['milepost/timeline-item'];
-const TEMPLATE = [['milepost/timeline-item', {}], ['milepost/timeline-item', {}]];
+const ALLOWED_BLOCKS = ['historylanes/timeline-item'];
+const TEMPLATE = [['historylanes/timeline-item', {}], ['historylanes/timeline-item', {}]];
 
-/* translators: %s: the default value from Settings → Milepost Timeline, e.g. "Vertical" */
-const defaultLabel = label => (0,external_wp_i18n_namespaceObject.sprintf)((0,external_wp_i18n_namespaceObject.__)('Default (%s)', 'milepost-timeline'), label);
+/* translators: %s: the default value from Settings → Historylanes, e.g. "Vertical" */
+const defaultLabel = label => (0,external_wp_i18n_namespaceObject.sprintf)((0,external_wp_i18n_namespaceObject.__)('Default (%s)', 'historylanes'), label);
 const toOptions = (choices, defaultValue) => [{
   label: defaultLabel(choices[defaultValue] || defaultValue),
   value: ''
@@ -587,33 +587,33 @@ function Edit({
       lanes
     }),
     style: {
-      '--milepost-line-color': lineColor,
-      '--milepost-background-color': backgroundColor,
-      '--milepost-item-spacing': `${itemSpacing}px`,
-      '--milepost-lane-count': branching ? lanes.length : undefined
+      '--historylanes-line-color': lineColor,
+      '--historylanes-background-color': backgroundColor,
+      '--historylanes-item-spacing': `${itemSpacing}px`,
+      '--historylanes-lane-count': branching ? lanes.length : undefined
     }
   });
   return (0,external_React_namespaceObject.createElement)(external_React_namespaceObject.Fragment, null, (0,external_React_namespaceObject.createElement)(external_wp_blockEditor_namespaceObject.InspectorControls, null, (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.PanelBody, {
-    title: (0,external_wp_i18n_namespaceObject.__)('Timeline Settings', 'milepost-timeline'),
+    title: (0,external_wp_i18n_namespaceObject.__)('Timeline Settings', 'historylanes'),
     initialOpen: true
   }, branching ? (0,external_React_namespaceObject.createElement)("p", {
-    className: "milepost-lanes-note"
-  }, (0,external_wp_i18n_namespaceObject.__)('Orientation: timelines with lanes use the vertical branching layout.', 'milepost-timeline')) : (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.SelectControl, {
-    label: (0,external_wp_i18n_namespaceObject.__)('Orientation', 'milepost-timeline'),
+    className: "historylanes-lanes-note"
+  }, (0,external_wp_i18n_namespaceObject.__)('Orientation: timelines with lanes use the vertical branching layout.', 'historylanes')) : (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.SelectControl, {
+    label: (0,external_wp_i18n_namespaceObject.__)('Orientation', 'historylanes'),
     value: orientation || '',
     options: toOptions(ORIENTATIONS, SETTINGS.orientation),
     onChange: value => setAttributes({
       orientation: value || undefined
     })
   }), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.SelectControl, {
-    label: (0,external_wp_i18n_namespaceObject.__)('Card Hover Effect', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Card Hover Effect', 'historylanes'),
     value: hoverEffect || '',
     options: toOptions(HOVER_EFFECTS, SETTINGS.hoverEffect),
     onChange: value => setAttributes({
       hoverEffect: value || undefined
     })
   }), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.RangeControl, {
-    label: (0,external_wp_i18n_namespaceObject.__)('Item Spacing (px)', 'milepost-timeline'),
+    label: (0,external_wp_i18n_namespaceObject.__)('Item Spacing (px)', 'historylanes'),
     value: itemSpacing,
     onChange: value => setAttributes({
       itemSpacing: value
@@ -627,9 +627,9 @@ function Edit({
     showLaneLabels: showLaneLabels,
     setAttributes: setAttributes
   }), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.PanelBody, {
-    title: (0,external_wp_i18n_namespaceObject.__)('Colors', 'milepost-timeline'),
+    title: (0,external_wp_i18n_namespaceObject.__)('Colors', 'historylanes'),
     initialOpen: false
-  }, (0,external_React_namespaceObject.createElement)("p", null, (0,external_React_namespaceObject.createElement)("strong", null, (0,external_wp_i18n_namespaceObject.__)('Line Color', 'milepost-timeline'))), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ColorPalette, {
+  }, (0,external_React_namespaceObject.createElement)("p", null, (0,external_React_namespaceObject.createElement)("strong", null, (0,external_wp_i18n_namespaceObject.__)('Line Color', 'historylanes'))), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ColorPalette, {
     value: lineColor,
     onChange: value => setAttributes({
       lineColor: value || undefined
@@ -638,16 +638,16 @@ function Edit({
     style: {
       marginTop: '20px'
     }
-  }, (0,external_React_namespaceObject.createElement)("strong", null, (0,external_wp_i18n_namespaceObject.__)('Background Color', 'milepost-timeline'))), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ColorPalette, {
+  }, (0,external_React_namespaceObject.createElement)("strong", null, (0,external_wp_i18n_namespaceObject.__)('Background Color', 'historylanes'))), (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ColorPalette, {
     value: backgroundColor,
     onChange: value => setAttributes({
       backgroundColor: value
     })
   }), (0,external_React_namespaceObject.createElement)("p", {
-    className: "milepost-defaults-hint"
-  }, (0,external_wp_i18n_namespaceObject.__)('Clear a color to use the site-wide default.', 'milepost-timeline'), ' ', SETTINGS.settingsUrl && (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ExternalLink, {
+    className: "historylanes-defaults-hint"
+  }, (0,external_wp_i18n_namespaceObject.__)('Clear a color to use the site-wide default.', 'historylanes'), ' ', SETTINGS.settingsUrl && (0,external_React_namespaceObject.createElement)(external_wp_components_namespaceObject.ExternalLink, {
     href: SETTINGS.settingsUrl
-  }, (0,external_wp_i18n_namespaceObject.__)('Settings → Milepost Timeline', 'milepost-timeline'))))), (0,external_React_namespaceObject.createElement)("div", {
+  }, (0,external_wp_i18n_namespaceObject.__)('Settings → Historylanes', 'historylanes'))))), (0,external_React_namespaceObject.createElement)("div", {
     ...blockProps
   }, (0,external_React_namespaceObject.createElement)(external_wp_blockEditor_namespaceObject.InnerBlocks, {
     allowedBlocks: ALLOWED_BLOCKS,
@@ -664,7 +664,7 @@ function Edit({
  * with defaults of "vertical" and #3858e9.
  *
  * Migration keeps the orientation as saved, so no existing timeline changes
- * layout, but drops the default line colour so it follows Settings → Milepost Timeline.
+ * layout, but drops the default line colour so it follows Settings → Historylanes.
  */
 const v1 = {
   attributes: {
@@ -712,11 +712,11 @@ const v1 = {
       itemSpacing
     } = attributes;
     const blockProps = external_wp_blockEditor_namespaceObject.useBlockProps.save({
-      className: `milepost-orientation-${orientation}`,
+      className: `historylanes-orientation-${orientation}`,
       style: {
-        '--milepost-line-color': lineColor,
-        '--milepost-background-color': backgroundColor,
-        '--milepost-item-spacing': `${itemSpacing}px`
+        '--historylanes-line-color': lineColor,
+        '--historylanes-background-color': backgroundColor,
+        '--historylanes-item-spacing': `${itemSpacing}px`
       }
     });
     return (0,external_React_namespaceObject.createElement)("div", {
@@ -726,7 +726,7 @@ const v1 = {
 };
 /* harmony default export */ const deprecated = ([v1]);
 ;// ./src/timeline/block.json
-const block_namespaceObject = /*#__PURE__*/JSON.parse('{"$schema":"https://schemas.wp.org/trunk/block.json","apiVersion":3,"name":"milepost/timeline","version":"1.0.0","title":"Milepost Timeline","category":"design","icon":"clock","description":"Create a beautiful vertical or horizontal timeline. By CodeThem.com.","keywords":["timeline","milestone","history","roadmap"],"textdomain":"milepost-timeline","attributes":{"orientation":{"type":"string","enum":["vertical","horizontal"]},"hoverEffect":{"type":"string","enum":["none","lift","shadow","grow","outline"]},"lineColor":{"type":"string"},"backgroundColor":{"type":"string"},"itemSpacing":{"type":"number","default":40},"lanes":{"type":"array","items":{"type":"object"}},"showLaneLabels":{"type":"boolean","default":true}},"providesContext":{"milepost/lanes":"lanes","milepost/showLaneLabels":"showLaneLabels"},"supports":{"align":["wide","full"],"html":false,"spacing":{"margin":true,"padding":true}},"editorScript":"file:./index.js","editorStyle":"file:./index.css","style":"file:./style-index.css"}');
+const block_namespaceObject = /*#__PURE__*/JSON.parse('{"$schema":"https://schemas.wp.org/trunk/block.json","apiVersion":3,"name":"historylanes/timeline","version":"1.0.0","title":"Historylanes Timeline","category":"design","icon":"clock","description":"Create a beautiful vertical or horizontal timeline. By CodeThem.com.","keywords":["timeline","milestone","history","roadmap"],"textdomain":"historylanes","attributes":{"orientation":{"type":"string","enum":["vertical","horizontal"]},"hoverEffect":{"type":"string","enum":["none","lift","shadow","grow","outline"]},"lineColor":{"type":"string"},"backgroundColor":{"type":"string"},"itemSpacing":{"type":"number","default":40},"lanes":{"type":"array","items":{"type":"object"}},"showLaneLabels":{"type":"boolean","default":true}},"providesContext":{"historylanes/lanes":"lanes","historylanes/showLaneLabels":"showLaneLabels"},"supports":{"align":["wide","full"],"html":false,"spacing":{"margin":true,"padding":true}},"editorScript":"file:./index.js","editorStyle":"file:./index.css","style":"file:./style-index.css"}');
 ;// ./src/timeline/index.js
 
 
@@ -853,7 +853,7 @@ const block_namespaceObject = /*#__PURE__*/JSON.parse('{"$schema":"https://schem
 /******/ 			return __webpack_require__.O(result);
 /******/ 		}
 /******/ 		
-/******/ 		const chunkLoadingGlobal = Array.isArray(globalThis["webpackChunkmilepost_timeline"]) ? globalThis["webpackChunkmilepost_timeline"] : (globalThis["webpackChunkmilepost_timeline"] = []);
+/******/ 		const chunkLoadingGlobal = Array.isArray(globalThis["webpackChunkhistorylanes"]) ? globalThis["webpackChunkhistorylanes"] : (globalThis["webpackChunkhistorylanes"] = []);
 /******/ 		chunkLoadingGlobal.forEach(webpackJsonpCallback.bind(null, 0));
 /******/ 		chunkLoadingGlobal.push = webpackJsonpCallback.bind(null, chunkLoadingGlobal.push.bind(chunkLoadingGlobal));
 /******/ 	})();

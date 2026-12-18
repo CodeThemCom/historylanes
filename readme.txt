@@ -1,4 +1,4 @@
-=== Milepost - Vertical & Horizontal Timeline ===
+=== Historylanes - Vertical & Horizontal Timelines ===
 Contributors: codethem
 Tags: timeline, history, horizontal timeline, vertical timeline, roadmap
 Requires at least: 6.3
@@ -12,11 +12,11 @@ Mark every milestone. A free timeline block whose lanes can branch and merge, pl
 
 == Description ==
 
-**Milepost** adds a timeline block to the WordPress block editor. Build a company history, a product roadmap, a step-by-step process or a résumé without writing code or installing a page builder.
+**Historylanes** adds a timeline block to the WordPress block editor. Build a company history, a product roadmap, a step-by-step process or a résumé without writing code or installing a page builder.
 
-Real stories aren't a straight line. Companies open offices and acquire other companies, products split into editions, two people's lives meet, and parallel projects come together at a launch. **Milepost's lanes let the timeline branch and merge**, so you can show all of that in one timeline.
+Real stories aren't a straight line. Companies open offices and acquire other companies, products split into editions, two people's lives meet, and parallel projects come together at a launch. **Historylanes's lanes let the timeline branch and merge**, so you can show all of that in one timeline.
 
-**Milepost is free. All of it, forever.** There is no Pro version, no locked features, no upsell notices, no account to create and no "powered by" link added to your site.
+**Historylanes is free. All of it, forever.** There is no Pro version, no locked features, no upsell notices, no account to create and no "powered by" link added to your site.
 
 = Features =
 
@@ -24,7 +24,7 @@ Real stories aren't a straight line. Companies open offices and acquire other co
 * **Ready-made examples**: three patterns to start from, covering a company history with an office and an acquisition, a couple's "Our story", and a product roadmap with parallel workstreams.
 * **Vertical or horizontal**: an alternating left/right vertical layout, or a horizontally scrolling row of cards. Switch with one setting.
 * **Per-item styling**: set the icon color, icon background and card background for each item individually, plus the line and background color for the whole timeline.
-* **Site-wide defaults**: set the default orientation, colors and card hover effect once in **Settings → Milepost Timeline**, or match your theme's accent color with one checkbox. Any timeline can still override them.
+* **Site-wide defaults**: set the default orientation, colors and card hover effect once in **Settings → Historylanes**, or match your theme's accent color with one checkbox. Any timeline can still override them.
 * **Card hover effects**: lift, shadow, grow or outline. Keyboard users get the same cue, and movement turns off for visitors who prefer reduced motion.
 * **94 built-in SVG icons**: flags, trophies, rockets, stars, calendars, buildings, people, charts, money, devices and more. Prefer emoji? Type any emoji to use it as the marker instead.
 * **Images and links**: add an image from the Media Library and a "Read more" link to any item.
@@ -44,7 +44,7 @@ Real stories aren't a straight line. Companies open offices and acquire other co
 
 = How it works =
 
-1. In the block editor, add the **Milepost Timeline** block.
+1. In the block editor, add the **Historylanes Timeline** block.
 2. Fill in each item: title, date, description, and optionally an image and link.
 3. Choose vertical or horizontal in the block settings.
 4. Pick icons and colors.
@@ -52,19 +52,19 @@ Real stories aren't a straight line. Companies open offices and acquire other co
 
 = Privacy =
 
-Milepost does not collect data, set cookies, track users or contact any external service.
+Historylanes does not collect data, set cookies, track users or contact any external service.
 
 = Source code =
 
-This is the compiled, ready-to-install build of Milepost. The complete human-readable source code is included in the WordPress.org version of the plugin, and CodeThem will provide it on request via https://codethem.com.
+This is the compiled, ready-to-install build of Historylanes. The complete human-readable source code is included in the WordPress.org version of the plugin, and CodeThem will provide it on request via https://codethem.com.
 
 == Installation ==
 
-1. In your WordPress admin, go to **Plugins → Add New Plugin** and search for "Milepost".
+1. In your WordPress admin, go to **Plugins → Add New Plugin** and search for "Historylanes".
 2. Click **Install Now**, then **Activate**.
-3. Edit any post or page, click **+**, and search for "Milepost" or "timeline".
+3. Edit any post or page, click **+**, and search for "Historylanes" or "timeline".
 
-To install manually, upload the `milepost-timeline` folder to `/wp-content/plugins/` and activate it on the **Plugins** screen.
+To install manually, upload the `historylanes` folder to `/wp-content/plugins/` and activate it on the **Plugins** screen.
 
 == Frequently Asked Questions ==
 
@@ -74,19 +74,19 @@ Yes. Every feature is free and will stay free. There is no premium version, and 
 
 = Does it add a credit link to my site? =
 
-No. Milepost never adds links, credits or branding to your site's frontend.
+No. Historylanes never adds links, credits or branding to your site's frontend.
 
 = Do I need a page builder? =
 
-No. Milepost works in the standard WordPress block editor. It does not need Elementor, Divi or any other page builder.
+No. Historylanes works in the standard WordPress block editor. It does not need Elementor, Divi or any other page builder.
 
 = Does it work with my theme? =
 
-Milepost works with any theme that supports the block editor, including block (FSE) themes and classic themes. To match your theme's colors, turn on **Use my theme's accent color** in **Settings → Milepost Timeline**.
+Historylanes works with any theme that supports the block editor, including block (FSE) themes and classic themes. To match your theme's colors, turn on **Use my theme's accent color** in **Settings → Historylanes**.
 
 = Can I change the look of all my timelines at once? =
 
-Yes. **Settings → Milepost Timeline** sets the default orientation, colors and hover effect. Every timeline that doesn't set its own value follows these defaults, including timelines you have already published.
+Yes. **Settings → Historylanes** sets the default orientation, colors and hover effect. Every timeline that doesn't set its own value follows these defaults, including timelines you have already published.
 
 = How do lanes work? =
 
@@ -96,7 +96,7 @@ Lanes use a vertical layout. Up to four lanes fit comfortably on a phone.
 
 = Can I mix vertical and horizontal on one page? =
 
-Each timeline block has one orientation. Add more than one Milepost block to a page to use both.
+Each timeline block has one orientation. Add more than one Historylanes block to a page to use both.
 
 = Is it mobile-friendly? =
 
@@ -122,7 +122,7 @@ Please use the plugin's support forum on WordPress.org.
 4. A horizontal timeline on the frontend.
 5. The icon picker and color settings.
 6. Lanes and the responsive layout on a phone.
-7. Site-wide defaults in Settings → Milepost Timeline.
+7. Site-wide defaults in Settings → Historylanes.
 
 == Changelog ==
 
@@ -133,7 +133,7 @@ Please use the plugin's support forum on WordPress.org.
 * Per-item colors, 94 built-in SVG icons and emoji markers.
 * Images and links on each item.
 * Responsive layout.
-* Site-wide defaults in Settings → Milepost Timeline: orientation, colors, theme accent color and card hover effect.
+* Site-wide defaults in Settings → Historylanes: orientation, colors, theme accent color and card hover effect.
 
 == Upgrade Notice ==
 

@@ -1,20 +1,20 @@
 <?php
 /**
- * Milepost lanes: timelines whose lines branch and merge.
+ * Historylanes lanes: timelines whose lines branch and merge.
  *
  * The graph is a line-by-line port of src/lanes/graph.mjs; both are tested
  * against tests/lanes-fixtures.json. The rail is drawn here, at render time,
  * so saved post content only holds the lane settings.
  *
- * @package milepost-timeline
+ * @package historylanes
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-const MILEPOST_MAX_LANES    = 4;
-const MILEPOST_LANE_PALETTE = array( '#38a169', '#ed8936', '#805ad5' );
+const HISTORYLANES_MAX_LANES    = 4;
+const HISTORYLANES_LANE_PALETTE = array( '#38a169', '#ed8936', '#805ad5' );
 
 /**
  * Compute the lanes graph. See computeGraph() in src/lanes/graph.mjs.
@@ -23,7 +23,7 @@ const MILEPOST_LANE_PALETTE = array( '#38a169', '#ed8936', '#805ad5' );
  * @param array $items Per item, in order: a lane id, or an array with lane and mergeIn.
  * @return array{rows: array, warnings: array}
  */
-function milepost_lanes_graph( array $lanes, array $items ) {
+function historylanes_lanes_graph( array $lanes, array $items ) {
 	$index = array();
 	foreach ( array_values( $lanes ) as $i => $lane ) {
 		$index[ (string) ( isset( $lane['id'] ) ? $lane['id'] : '' ) ] = $i;
@@ -144,12 +144,12 @@ function milepost_lanes_graph( array $lanes, array $items ) {
  * @param mixed $lanes Raw attribute.
  * @return array
  */
-function milepost_lanes_clean( $lanes ) {
+function historylanes_lanes_clean( $lanes ) {
 	if ( ! is_array( $lanes ) ) {
 		return array();
 	}
 	$clean = array();
-	foreach ( array_slice( array_values( $lanes ), 0, MILEPOST_MAX_LANES ) as $lane ) {
+	foreach ( array_slice( array_values( $lanes ), 0, HISTORYLANES_MAX_LANES ) as $lane ) {
 		if ( ! is_array( $lane ) || ! isset( $lane['id'] ) || ! is_scalar( $lane['id'] ) ) {
 			continue;
 		}
@@ -171,13 +171,13 @@ function milepost_lanes_clean( $lanes ) {
  * @param int   $i     Lane index.
  * @return string
  */
-function milepost_lane_color( array $lanes, $i ) {
+function historylanes_lane_color( array $lanes, $i ) {
 	if ( ! empty( $lanes[ $i ]['color'] ) ) {
 		return $lanes[ $i ]['color'];
 	}
 	return 0 === $i
-		? 'var(--milepost-line-color, var(--milepost-default-line-color, #3858e9))'
-		: MILEPOST_LANE_PALETTE[ ( $i - 1 ) % count( MILEPOST_LANE_PALETTE ) ];
+		? 'var(--historylanes-line-color, var(--historylanes-default-line-color, #3858e9))'
+		: HISTORYLANES_LANE_PALETTE[ ( $i - 1 ) % count( HISTORYLANES_LANE_PALETTE ) ];
 }
 
 /**
@@ -187,32 +187,32 @@ function milepost_lane_color( array $lanes, $i ) {
  * @param int   $i     Lane index.
  * @return string
  */
-function milepost_lane_label( array $lanes, $i ) {
+function historylanes_lane_label( array $lanes, $i ) {
 	if ( isset( $lanes[ $i ] ) && '' !== trim( $lanes[ $i ]['label'] ) ) {
 		return $lanes[ $i ]['label'];
 	}
 	/* translators: %d: lane number */
-	return sprintf( __( 'Lane %d', 'milepost-timeline' ), $i + 1 );
+	return sprintf( __( 'Lane %d', 'historylanes' ), $i + 1 );
 }
 
 /**
  * The decorative rail of one row.
  *
- * @param array $row   Row from milepost_lanes_graph().
+ * @param array $row   Row from historylanes_lanes_graph().
  * @param array $lanes Clean lanes.
  * @return string
  */
-function milepost_lanes_rail_html( array $row, array $lanes ) {
-	$html = '<div class="milepost-rail" aria-hidden="true">';
+function historylanes_lanes_rail_html( array $row, array $lanes ) {
+	$html = '<div class="historylanes-rail" aria-hidden="true">';
 
 	foreach ( $row['segments'] as $segment ) {
 		list( $lane, $from, $to ) = $segment;
 		$html                    .= sprintf(
-			'<span class="milepost-rail__line is-from-%1$s is-to-%2$s" style="--milepost-lane:%3$d;--milepost-lane-color:%4$s"></span>',
+			'<span class="historylanes-rail__line is-from-%1$s is-to-%2$s" style="--historylanes-lane:%3$d;--historylanes-lane-color:%4$s"></span>',
 			esc_attr( $from ),
 			esc_attr( $to ),
 			$lane,
-			esc_attr( milepost_lane_color( $lanes, $lane ) )
+			esc_attr( historylanes_lane_color( $lanes, $lane ) )
 		);
 	}
 
@@ -220,10 +220,10 @@ function milepost_lanes_rail_html( array $row, array $lanes ) {
 		list( $from, $to, $color ) = $curve;
 		$path                      = $to > $from ? 'M0 0C0 50 100 50 100 100' : 'M100 0C100 50 0 50 0 100';
 		$html                     .= sprintf(
-			'<svg class="milepost-rail__curve" style="--milepost-curve-start:%1$d;--milepost-curve-span:%2$d;--milepost-lane-color:%3$s" viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false"><path d="%4$s"/></svg>',
+			'<svg class="historylanes-rail__curve" style="--historylanes-curve-start:%1$d;--historylanes-curve-span:%2$d;--historylanes-lane-color:%3$s" viewBox="0 0 100 100" preserveAspectRatio="none" focusable="false"><path d="%4$s"/></svg>',
 			min( $from, $to ),
 			abs( $to - $from ),
-			esc_attr( milepost_lane_color( $lanes, $color ) ),
+			esc_attr( historylanes_lane_color( $lanes, $color ) ),
 			$path
 		);
 	}
@@ -234,44 +234,44 @@ function milepost_lanes_rail_html( array $row, array $lanes ) {
 /**
  * The lane label shown on a card, with forks and merges spelled out for screen readers.
  *
- * @param array $row         Row from milepost_lanes_graph().
+ * @param array $row         Row from historylanes_lanes_graph().
  * @param array $lanes       Clean lanes.
  * @param bool  $show_labels Show the label, or keep it for screen readers only.
  * @return string
  */
-function milepost_lanes_label_html( array $row, array $lanes, $show_labels ) {
+function historylanes_lanes_label_html( array $row, array $lanes, $show_labels ) {
 	$lane  = $row['lane'];
-	$name  = milepost_lane_label( $lanes, $lane );
+	$name  = historylanes_lane_label( $lanes, $lane );
 	$notes = array();
 
 	if ( null !== $row['forkFrom'] ) {
 		/* translators: 1: lane name, 2: the lane it branches from */
-		$notes[] = sprintf( __( '%1$s branches from %2$s here.', 'milepost-timeline' ), $name, milepost_lane_label( $lanes, $row['forkFrom'] ) );
+		$notes[] = sprintf( __( '%1$s branches from %2$s here.', 'historylanes' ), $name, historylanes_lane_label( $lanes, $row['forkFrom'] ) );
 	}
 	foreach ( $row['mergesIn'] as $merging ) {
 		/* translators: 1: lane name, 2: the lane it merges into */
-		$notes[] = sprintf( __( '%1$s merges into %2$s here.', 'milepost-timeline' ), milepost_lane_label( $lanes, $merging ), $name );
+		$notes[] = sprintf( __( '%1$s merges into %2$s here.', 'historylanes' ), historylanes_lane_label( $lanes, $merging ), $name );
 	}
 
-	$sr = $notes ? '<span class="milepost-sr-only"> ' . esc_html( implode( ' ', $notes ) ) . '</span>' : '';
+	$sr = $notes ? '<span class="historylanes-sr-only"> ' . esc_html( implode( ' ', $notes ) ) . '</span>' : '';
 
 	return sprintf(
-		'<span class="milepost-item-lane%1$s" style="--milepost-lane-color:%2$s">%3$s%4$s</span>',
-		$show_labels ? '' : ' milepost-sr-only',
-		esc_attr( milepost_lane_color( $lanes, $lane ) ),
+		'<span class="historylanes-item-lane%1$s" style="--historylanes-lane-color:%2$s">%3$s%4$s</span>',
+		$show_labels ? '' : ' historylanes-sr-only',
+		esc_attr( historylanes_lane_color( $lanes, $lane ) ),
 		esc_html( $name ),
 		$sr
 	);
 }
 
 /**
- * A random key, new on every request, that marks the lane data Milepost itself
+ * A random key, new on every request, that marks the lane data Historylanes itself
  * attached to an item. Post content can't know it, so an item can't bring its
- * own `__milepostLanes` attribute and have it printed.
+ * own `__historylanesLanes` attribute and have it printed.
  *
  * @return string
  */
-function milepost_lanes_token() {
+function historylanes_lanes_token() {
 	static $token = null;
 	if ( null === $token ) {
 		$token = wp_generate_password( 32, false );
@@ -285,12 +285,12 @@ function milepost_lanes_token() {
  * @param array $parsed_block Parsed block.
  * @return array
  */
-function milepost_lanes_prepare( $parsed_block ) {
-	if ( ! isset( $parsed_block['blockName'] ) || 'milepost/timeline' !== $parsed_block['blockName'] ) {
+function historylanes_lanes_prepare( $parsed_block ) {
+	if ( ! isset( $parsed_block['blockName'] ) || 'historylanes/timeline' !== $parsed_block['blockName'] ) {
 		return $parsed_block;
 	}
 
-	$lanes = milepost_lanes_clean( isset( $parsed_block['attrs']['lanes'] ) ? $parsed_block['attrs']['lanes'] : null );
+	$lanes = historylanes_lanes_clean( isset( $parsed_block['attrs']['lanes'] ) ? $parsed_block['attrs']['lanes'] : null );
 	if ( count( $lanes ) < 2 || empty( $parsed_block['innerBlocks'] ) ) {
 		return $parsed_block;
 	}
@@ -298,7 +298,7 @@ function milepost_lanes_prepare( $parsed_block ) {
 	$positions = array();
 	$items     = array();
 	foreach ( $parsed_block['innerBlocks'] as $i => $inner ) {
-		if ( isset( $inner['blockName'] ) && 'milepost/timeline-item' === $inner['blockName'] ) {
+		if ( isset( $inner['blockName'] ) && 'historylanes/timeline-item' === $inner['blockName'] ) {
 			$attrs       = isset( $inner['attrs'] ) ? $inner['attrs'] : array();
 			$positions[] = $i;
 			$items[]     = array(
@@ -308,21 +308,21 @@ function milepost_lanes_prepare( $parsed_block ) {
 		}
 	}
 
-	$graph       = milepost_lanes_graph( $lanes, $items );
+	$graph       = historylanes_lanes_graph( $lanes, $items );
 	$show_labels = ! isset( $parsed_block['attrs']['showLaneLabels'] ) || false !== $parsed_block['attrs']['showLaneLabels'];
 
 	foreach ( $graph['rows'] as $r => $row ) {
-		$parsed_block['innerBlocks'][ $positions[ $r ] ]['attrs']['__milepostLanes'] = array(
-			'rail'  => milepost_lanes_rail_html( $row, $lanes ),
-			'label' => milepost_lanes_label_html( $row, $lanes, $show_labels ),
-			'style' => sprintf( '--milepost-lane:%d;--milepost-lane-color:%s', $row['lane'], milepost_lane_color( $lanes, $row['lane'] ) ),
-			'token' => milepost_lanes_token(),
+		$parsed_block['innerBlocks'][ $positions[ $r ] ]['attrs']['__historylanesLanes'] = array(
+			'rail'  => historylanes_lanes_rail_html( $row, $lanes ),
+			'label' => historylanes_lanes_label_html( $row, $lanes, $show_labels ),
+			'style' => sprintf( '--historylanes-lane:%d;--historylanes-lane-color:%s', $row['lane'], historylanes_lane_color( $lanes, $row['lane'] ) ),
+			'token' => historylanes_lanes_token(),
 		);
 	}
 
 	return $parsed_block;
 }
-add_filter( 'render_block_data', 'milepost_lanes_prepare' );
+add_filter( 'render_block_data', 'historylanes_lanes_prepare' );
 
 /**
  * Put the rail and the lane label into a lane timeline's item.
@@ -331,15 +331,15 @@ add_filter( 'render_block_data', 'milepost_lanes_prepare' );
  * @param array  $block   Parsed block.
  * @return string
  */
-function milepost_lanes_render_item( $content, $block ) {
-	if ( empty( $block['attrs']['__milepostLanes'] ) || ! is_array( $block['attrs']['__milepostLanes'] ) ) {
+function historylanes_lanes_render_item( $content, $block ) {
+	if ( empty( $block['attrs']['__historylanesLanes'] ) || ! is_array( $block['attrs']['__historylanesLanes'] ) ) {
 		return $content;
 	}
-	$lanes = $block['attrs']['__milepostLanes'];
+	$lanes = $block['attrs']['__historylanesLanes'];
 
-	// Only use what milepost_lanes_prepare() attached during this request.
+	// Only use what historylanes_lanes_prepare() attached during this request.
 	if ( ! isset( $lanes['token'], $lanes['rail'], $lanes['label'], $lanes['style'] )
-		|| ! is_string( $lanes['token'] ) || ! hash_equals( milepost_lanes_token(), $lanes['token'] )
+		|| ! is_string( $lanes['token'] ) || ! hash_equals( historylanes_lanes_token(), $lanes['token'] )
 		|| ! is_string( $lanes['rail'] ) || ! is_string( $lanes['label'] ) || ! is_string( $lanes['style'] ) ) {
 		return $content;
 	}
@@ -363,7 +363,7 @@ function milepost_lanes_render_item( $content, $block ) {
 		1
 	);
 
-	$card = '<div class="milepost-item-card">';
+	$card = '<div class="historylanes-item-card">';
 	$at   = strpos( $content, $card );
 	if ( false !== $at ) {
 		$content = substr_replace( $content, $card . $lanes['label'], $at, strlen( $card ) );
@@ -371,4 +371,4 @@ function milepost_lanes_render_item( $content, $block ) {
 
 	return $content;
 }
-add_filter( 'render_block_milepost/timeline-item', 'milepost_lanes_render_item', 10, 2 );
+add_filter( 'render_block_historylanes/timeline-item', 'historylanes_lanes_render_item', 10, 2 );

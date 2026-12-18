@@ -1,4 +1,4 @@
-# Milepost - Vertical & Horizontal Timeline
+# Historylanes - Vertical & Horizontal Timelines
 
 **Mark every milestone.** A free, lightweight timeline block for the WordPress block editor: vertical or horizontal layouts, per-item colors, 94 SVG icons and emoji markers.
 
@@ -6,10 +6,10 @@
 
 ## Download & install
 
-1. Go to **[Releases](https://github.com/CodeThemCom/milepost-timeline/releases/latest)** and download **`milepost-timeline-1.0.0.zip`**.
-   > Use the zip from Releases, not the green **Code → Download ZIP** button. That one unpacks into a `milepost-timeline-main` folder.
+1. Go to **[Releases](https://github.com/CodeThemCom/historylanes/releases/latest)** and download **`historylanes-1.0.0.zip`**.
+   > Use the zip from Releases, not the green **Code → Download ZIP** button. That one unpacks into a `historylanes-main` folder.
 2. In WordPress, go to **Plugins → Add New Plugin → Upload Plugin**, choose the zip, then click **Install Now** and **Activate**.
-3. Edit any post or page, click **+** and search for **Milepost**.
+3. Edit any post or page, click **+** and search for **Historylanes**.
 
 Requires WordPress 6.3+ and PHP 7.4+.
 
@@ -29,9 +29,9 @@ Download the new zip from Releases and upload it the same way. WordPress will of
 
 ## About this repository
 
-This repository contains the **compiled, ready-to-install plugin** only. The full human-readable source code is included in the WordPress.org version of Milepost, and is available on request from [CodeThem](https://codethem.com).
+This repository contains the **compiled, ready-to-install plugin** only. The full human-readable source code is included in the WordPress.org version of Historylanes, and is available on request from [CodeThem](https://codethem.com).
 
-Found a bug or have an idea? [Open an issue](https://github.com/CodeThemCom/milepost-timeline/issues).
+Found a bug or have an idea? [Open an issue](https://github.com/CodeThemCom/historylanes/issues).
 
 ## License
 

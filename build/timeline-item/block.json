@@ -1,12 +1,12 @@
 {
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
-  "name": "milepost/timeline-item",
+  "name": "historylanes/timeline-item",
   "version": "1.0.0",
   "title": "Timeline Item",
   "category": "design",
   "parent": [
-    "milepost/timeline"
+    "historylanes/timeline"
   ],
   "icon": "marker",
   "description": "A single item in the timeline.",
@@ -15,7 +15,7 @@
     "event",
     "milestone"
   ],
-  "textdomain": "milepost-timeline",
+  "textdomain": "historylanes",
   "attributes": {
     "title": {
       "type": "string",
@@ -76,8 +76,8 @@
     }
   },
   "usesContext": [
-    "milepost/lanes",
-    "milepost/showLaneLabels"
+    "historylanes/lanes",
+    "historylanes/showLaneLabels"
   ],
   "supports": {
     "html": false,

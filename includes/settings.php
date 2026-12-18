@@ -1,22 +1,22 @@
 <?php
 /**
- * Milepost global settings: Settings → Milepost Timeline.
+ * Historylanes global settings: Settings → Historylanes.
  *
- * Stores site-wide defaults in the `milepost_settings` option. A timeline or
+ * Stores site-wide defaults in the `historylanes_settings` option. A timeline or
  * item that leaves a setting empty in the block sidebar uses these defaults,
  * so changing them here restyles every timeline that hasn't overridden them.
  *
- * @package milepost-timeline
+ * @package historylanes
  */
 
 if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-const MILEPOST_OPTION = 'milepost_settings';
+const HISTORYLANES_OPTION = 'historylanes_settings';
 
 /** Built-in colours, used when a setting is left empty. Keep in sync with the SCSS fallbacks. */
-const MILEPOST_BUILTIN_COLORS = array(
+const HISTORYLANES_BUILTIN_COLORS = array(
 	'line_color'    => '#3858e9',
 	'icon_color'    => '#ffffff',
 	'icon_bg_color' => '#3858e9',
@@ -28,18 +28,18 @@ const MILEPOST_BUILTIN_COLORS = array(
  *
  * @return array<string, array<string, string>>
  */
-function milepost_setting_choices() {
+function historylanes_setting_choices() {
 	return array(
 		'orientation'  => array(
-			'vertical'   => __( 'Vertical', 'milepost-timeline' ),
-			'horizontal' => __( 'Horizontal', 'milepost-timeline' ),
+			'vertical'   => __( 'Vertical', 'historylanes' ),
+			'horizontal' => __( 'Horizontal', 'historylanes' ),
 		),
 		'hover_effect' => array(
-			'none'    => __( 'None', 'milepost-timeline' ),
-			'lift'    => __( 'Lift', 'milepost-timeline' ),
-			'shadow'  => __( 'Shadow', 'milepost-timeline' ),
-			'grow'    => __( 'Grow', 'milepost-timeline' ),
-			'outline' => __( 'Outline', 'milepost-timeline' ),
+			'none'    => __( 'None', 'historylanes' ),
+			'lift'    => __( 'Lift', 'historylanes' ),
+			'shadow'  => __( 'Shadow', 'historylanes' ),
+			'grow'    => __( 'Grow', 'historylanes' ),
+			'outline' => __( 'Outline', 'historylanes' ),
 		),
 	);
 }
@@ -49,7 +49,7 @@ function milepost_setting_choices() {
  *
  * @return array<string, mixed>
  */
-function milepost_default_settings() {
+function historylanes_default_settings() {
 	return array(
 		'orientation'      => 'vertical',
 		'hover_effect'     => 'lift',
@@ -66,9 +66,9 @@ function milepost_default_settings() {
  *
  * @return array<string, mixed>
  */
-function milepost_get_settings() {
-	$saved = get_option( MILEPOST_OPTION, array() );
-	return wp_parse_args( is_array( $saved ) ? $saved : array(), milepost_default_settings() );
+function historylanes_get_settings() {
+	$saved = get_option( HISTORYLANES_OPTION, array() );
+	return wp_parse_args( is_array( $saved ) ? $saved : array(), historylanes_default_settings() );
 }
 
 /**
@@ -77,10 +77,10 @@ function milepost_get_settings() {
  * @param mixed $input Raw form values.
  * @return array<string, mixed>
  */
-function milepost_sanitize_settings( $input ) {
+function historylanes_sanitize_settings( $input ) {
 	$input    = is_array( $input ) ? $input : array();
-	$defaults = milepost_default_settings();
-	$choices  = milepost_setting_choices();
+	$defaults = historylanes_default_settings();
+	$choices  = historylanes_setting_choices();
 	$clean    = array();
 
 	foreach ( $choices as $key => $allowed ) {
@@ -90,7 +90,7 @@ function milepost_sanitize_settings( $input ) {
 
 	$clean['use_theme_colors'] = ! empty( $input['use_theme_colors'] );
 
-	foreach ( array_keys( MILEPOST_BUILTIN_COLORS ) as $key ) {
+	foreach ( array_keys( HISTORYLANES_BUILTIN_COLORS ) as $key ) {
 		$value         = isset( $input[ $key ] ) ? sanitize_hex_color( $input[ $key ] ) : '';
 		$clean[ $key ] = $value ? strtolower( $value ) : '';
 	}
@@ -103,7 +103,7 @@ function milepost_sanitize_settings( $input ) {
  *
  * @return array{slug: string, name: string, color: string}|null
  */
-function milepost_theme_accent() {
+function historylanes_theme_accent() {
 	if ( ! function_exists( 'wp_get_global_settings' ) ) {
 		return null;
 	}
@@ -140,7 +140,7 @@ function milepost_theme_accent() {
  * @param string $fallback Returned when $hex isn't a hex colour.
  * @return string
  */
-function milepost_contrast_color( $hex, $fallback ) {
+function historylanes_contrast_color( $hex, $fallback ) {
 	$hex = sanitize_hex_color( $hex );
 	if ( ! $hex ) {
 		return $fallback;
@@ -168,24 +168,24 @@ function milepost_contrast_color( $hex, $fallback ) {
  *
  * @return string
  */
-function milepost_default_css() {
-	$settings = milepost_get_settings();
+function historylanes_default_css() {
+	$settings = historylanes_get_settings();
 	$vars     = array();
 
-	foreach ( MILEPOST_BUILTIN_COLORS as $key => $builtin ) {
+	foreach ( HISTORYLANES_BUILTIN_COLORS as $key => $builtin ) {
 		if ( '' !== $settings[ $key ] && $builtin !== $settings[ $key ] ) {
 			$vars[ str_replace( '_', '-', $key ) ] = $settings[ $key ];
 		}
 	}
 
 	if ( $settings['use_theme_colors'] ) {
-		$accent = milepost_theme_accent();
+		$accent = historylanes_theme_accent();
 		if ( $accent ) {
 			$accent_var            = 'var(--wp--preset--color--' . sanitize_key( $accent['slug'] ) . ')';
 			$vars['line-color']    = $accent_var;
 			$vars['icon-bg-color'] = $accent_var;
 			$vars['link-color']    = $accent_var;
-			$vars['icon-color']    = milepost_contrast_color( $accent['color'], '#ffffff' );
+			$vars['icon-color']    = historylanes_contrast_color( $accent['color'], '#ffffff' );
 		}
 	} elseif ( isset( $vars['icon-bg-color'] ) ) {
 		$vars['link-color'] = $vars['icon-bg-color'];
@@ -197,7 +197,7 @@ function milepost_default_css() {
 
 	$css = ':root{';
 	foreach ( $vars as $name => $value ) {
-		$css .= '--milepost-default-' . $name . ':' . $value . ';';
+		$css .= '--historylanes-default-' . $name . ':' . $value . ';';
 	}
 	return $css . '}';
 }
@@ -206,25 +206,25 @@ function milepost_default_css() {
  * Print the defaults with the timeline stylesheet (frontend and editor), and
  * hand the editor the defaults it needs to preview un-overridden blocks.
  */
-function milepost_attach_defaults() {
-	$css = milepost_default_css();
+function historylanes_attach_defaults() {
+	$css = historylanes_default_css();
 	if ( $css ) {
-		wp_add_inline_style( 'milepost-timeline-style', $css );
+		wp_add_inline_style( 'historylanes-timeline-style', $css );
 	}
 
-	$settings = milepost_get_settings();
+	$settings = historylanes_get_settings();
 	$data     = array(
 		'orientation' => $settings['orientation'],
 		'hoverEffect' => $settings['hover_effect'],
-		'settingsUrl' => current_user_can( 'manage_options' ) ? admin_url( 'options-general.php?page=milepost' ) : '',
+		'settingsUrl' => current_user_can( 'manage_options' ) ? admin_url( 'options-general.php?page=historylanes' ) : '',
 	);
-	$script   = 'window.milepostSettings = ' . wp_json_encode( $data ) . ';';
+	$script   = 'window.historylanesSettings = ' . wp_json_encode( $data ) . ';';
 
-	foreach ( array( 'milepost-timeline-editor-script', 'milepost-timeline-item-editor-script' ) as $handle ) {
+	foreach ( array( 'historylanes-timeline-editor-script', 'historylanes-timeline-item-editor-script' ) as $handle ) {
 		wp_add_inline_script( $handle, $script, 'before' );
 	}
 }
-add_action( 'init', 'milepost_attach_defaults', 20 );
+add_action( 'init', 'historylanes_attach_defaults', 20 );
 
 /**
  * Add the global orientation and hover classes to timelines that don't set their own.
@@ -232,7 +232,7 @@ add_action( 'init', 'milepost_attach_defaults', 20 );
  * @param string $content Rendered block HTML.
  * @return string
  */
-function milepost_render_timeline( $content ) {
+function historylanes_render_timeline( $content ) {
 	if ( ! class_exists( 'WP_HTML_Tag_Processor' ) ) {
 		return $content;
 	}
@@ -243,61 +243,61 @@ function milepost_render_timeline( $content ) {
 	}
 
 	$classes  = (string) $tags->get_attribute( 'class' );
-	$settings = milepost_get_settings();
+	$settings = historylanes_get_settings();
 
 	// Lane timelines always use the branching layout, so they get no orientation.
-	if ( false === strpos( $classes, 'milepost-orientation-' ) && false === strpos( $classes, 'milepost-has-lanes' ) ) {
-		$tags->add_class( 'milepost-orientation-' . $settings['orientation'] );
+	if ( false === strpos( $classes, 'historylanes-orientation-' ) && false === strpos( $classes, 'historylanes-has-lanes' ) ) {
+		$tags->add_class( 'historylanes-orientation-' . $settings['orientation'] );
 	}
-	if ( false === strpos( $classes, 'milepost-hover-' ) ) {
-		$tags->add_class( 'milepost-hover-' . $settings['hover_effect'] );
+	if ( false === strpos( $classes, 'historylanes-hover-' ) ) {
+		$tags->add_class( 'historylanes-hover-' . $settings['hover_effect'] );
 	}
 
 	return $tags->get_updated_html();
 }
-add_filter( 'render_block_milepost/timeline', 'milepost_render_timeline' );
+add_filter( 'render_block_historylanes/timeline', 'historylanes_render_timeline' );
 
 /**
  * Register the option and the settings page.
  */
-function milepost_register_settings() {
+function historylanes_register_settings() {
 	register_setting(
-		'milepost',
-		MILEPOST_OPTION,
+		'historylanes',
+		HISTORYLANES_OPTION,
 		array(
 			'type'              => 'array',
-			'sanitize_callback' => 'milepost_sanitize_settings',
-			'default'           => milepost_default_settings(),
+			'sanitize_callback' => 'historylanes_sanitize_settings',
+			'default'           => historylanes_default_settings(),
 		)
 	);
 }
-add_action( 'admin_init', 'milepost_register_settings' );
+add_action( 'admin_init', 'historylanes_register_settings' );
 
 /**
- * Add Settings → Milepost Timeline.
+ * Add Settings → Historylanes.
  */
-function milepost_add_settings_page() {
+function historylanes_add_settings_page() {
 	$hook = add_options_page(
-		__( 'Milepost Timeline Settings', 'milepost-timeline' ),
-		__( 'Milepost Timeline', 'milepost-timeline' ),
+		__( 'Historylanes Settings', 'historylanes' ),
+		__( 'Historylanes', 'historylanes' ),
 		'manage_options',
-		'milepost',
-		'milepost_render_settings_page'
+		'historylanes',
+		'historylanes_render_settings_page'
 	);
 
-	add_action( 'admin_print_styles-' . $hook, 'milepost_settings_assets' );
+	add_action( 'admin_print_styles-' . $hook, 'historylanes_settings_assets' );
 }
-add_action( 'admin_menu', 'milepost_add_settings_page' );
+add_action( 'admin_menu', 'historylanes_add_settings_page' );
 
 /**
  * Colour picker and page styles, on the settings page only.
  */
-function milepost_settings_assets() {
-	$base = plugin_dir_url( MILEPOST_FILE ) . 'assets/';
+function historylanes_settings_assets() {
+	$base = plugin_dir_url( HISTORYLANES_FILE ) . 'assets/';
 
 	wp_enqueue_style( 'wp-color-picker' );
-	wp_enqueue_style( 'milepost-admin', $base . 'admin.css', array(), MILEPOST_VERSION );
-	wp_enqueue_script( 'milepost-admin', $base . 'admin.js', array( 'wp-color-picker' ), MILEPOST_VERSION, true );
+	wp_enqueue_style( 'historylanes-admin', $base . 'admin.css', array(), HISTORYLANES_VERSION );
+	wp_enqueue_script( 'historylanes-admin', $base . 'admin.js', array( 'wp-color-picker' ), HISTORYLANES_VERSION, true );
 }
 
 /**
@@ -306,12 +306,12 @@ function milepost_settings_assets() {
  * @param string[] $links Existing action links.
  * @return string[]
  */
-function milepost_action_links( $links ) {
-	$url = admin_url( 'options-general.php?page=milepost' );
-	array_unshift( $links, '<a href="' . esc_url( $url ) . '">' . esc_html__( 'Settings', 'milepost-timeline' ) . '</a>' );
+function historylanes_action_links( $links ) {
+	$url = admin_url( 'options-general.php?page=historylanes' );
+	array_unshift( $links, '<a href="' . esc_url( $url ) . '">' . esc_html__( 'Settings', 'historylanes' ) . '</a>' );
 	return $links;
 }
-add_filter( 'plugin_action_links_' . plugin_basename( MILEPOST_FILE ), 'milepost_action_links' );
+add_filter( 'plugin_action_links_' . plugin_basename( HISTORYLANES_FILE ), 'historylanes_action_links' );
 
 /**
  * A select field.
@@ -320,9 +320,9 @@ add_filter( 'plugin_action_links_' . plugin_basename( MILEPOST_FILE ), 'milepost
  * @param string $value    Current value.
  * @param string $label_id Id for the <label>.
  */
-function milepost_select_field( $key, $value, $label_id ) {
-	$choices = milepost_setting_choices();
-	printf( '<select id="%1$s" name="%2$s[%3$s]">', esc_attr( $label_id ), esc_attr( MILEPOST_OPTION ), esc_attr( $key ) );
+function historylanes_select_field( $key, $value, $label_id ) {
+	$choices = historylanes_setting_choices();
+	printf( '<select id="%1$s" name="%2$s[%3$s]">', esc_attr( $label_id ), esc_attr( HISTORYLANES_OPTION ), esc_attr( $key ) );
 	foreach ( $choices[ $key ] as $option => $label ) {
 		printf( '<option value="%1$s"%2$s>%3$s</option>', esc_attr( $option ), selected( $value, $option, false ), esc_html( $label ) );
 	}
@@ -335,14 +335,14 @@ function milepost_select_field( $key, $value, $label_id ) {
  * @param string $key   Setting key.
  * @param string $value Current value ('' = built-in).
  */
-function milepost_color_field( $key, $value ) {
+function historylanes_color_field( $key, $value ) {
 	printf(
-		'<input type="text" class="milepost-color" id="milepost-%1$s" name="%2$s[%3$s]" value="%4$s" data-default-color="%5$s" />',
+		'<input type="text" class="historylanes-color" id="historylanes-%1$s" name="%2$s[%3$s]" value="%4$s" data-default-color="%5$s" />',
 		esc_attr( str_replace( '_', '-', $key ) ),
-		esc_attr( MILEPOST_OPTION ),
+		esc_attr( HISTORYLANES_OPTION ),
 		esc_attr( $key ),
 		esc_attr( $value ),
-		esc_attr( MILEPOST_BUILTIN_COLORS[ $key ] )
+		esc_attr( HISTORYLANES_BUILTIN_COLORS[ $key ] )
 	);
 }
 
@@ -353,12 +353,12 @@ function milepost_color_field( $key, $value ) {
  * @param string $content utm_content value.
  * @return string
  */
-function milepost_codethem_url( $path, $content ) {
+function historylanes_codethem_url( $path, $content ) {
 	return add_query_arg(
 		array(
-			'utm_source'   => 'milepost',
+			'utm_source'   => 'historylanes',
 			'utm_medium'   => 'plugin-settings',
-			'utm_campaign' => 'milepost-timeline',
+			'utm_campaign' => 'historylanes',
 			'utm_content'  => $content,
 		),
 		'https://codethem.com' . $path
@@ -366,84 +366,84 @@ function milepost_codethem_url( $path, $content ) {
 }
 
 /**
- * Render Settings → Milepost Timeline.
+ * Render Settings → Historylanes.
  */
-function milepost_render_settings_page() {
+function historylanes_render_settings_page() {
 	if ( ! current_user_can( 'manage_options' ) ) {
 		return;
 	}
 
-	$settings = milepost_get_settings();
-	$accent   = milepost_theme_accent();
-	$name     = MILEPOST_OPTION;
+	$settings = historylanes_get_settings();
+	$accent   = historylanes_theme_accent();
+	$name     = HISTORYLANES_OPTION;
 	?>
-	<div class="wrap milepost-settings">
-		<h1><?php esc_html_e( 'Milepost Timeline Settings', 'milepost-timeline' ); ?></h1>
-		<p class="milepost-settings__intro">
-			<?php esc_html_e( 'Site-wide defaults for your timelines. Any timeline or item can still override them in the block sidebar. Timelines that don\'t override a setting follow these defaults, including ones you have already published.', 'milepost-timeline' ); ?>
+	<div class="wrap historylanes-settings">
+		<h1><?php esc_html_e( 'Historylanes Settings', 'historylanes' ); ?></h1>
+		<p class="historylanes-settings__intro">
+			<?php esc_html_e( 'Site-wide defaults for your timelines. Any timeline or item can still override them in the block sidebar. Timelines that don\'t override a setting follow these defaults, including ones you have already published.', 'historylanes' ); ?>
 		</p>
 
-		<div class="milepost-settings__layout">
-			<form method="post" action="options.php" class="milepost-settings__main">
-				<?php settings_fields( 'milepost' ); ?>
+		<div class="historylanes-settings__layout">
+			<form method="post" action="options.php" class="historylanes-settings__main">
+				<?php settings_fields( 'historylanes' ); ?>
 
-				<h2><?php esc_html_e( 'Layout', 'milepost-timeline' ); ?></h2>
+				<h2><?php esc_html_e( 'Layout', 'historylanes' ); ?></h2>
 				<table class="form-table" role="presentation">
 					<tr>
-						<th scope="row"><label for="milepost-orientation"><?php esc_html_e( 'Default orientation', 'milepost-timeline' ); ?></label></th>
-						<td><?php milepost_select_field( 'orientation', $settings['orientation'], 'milepost-orientation' ); ?></td>
+						<th scope="row"><label for="historylanes-orientation"><?php esc_html_e( 'Default orientation', 'historylanes' ); ?></label></th>
+						<td><?php historylanes_select_field( 'orientation', $settings['orientation'], 'historylanes-orientation' ); ?></td>
 					</tr>
 					<tr>
-						<th scope="row"><label for="milepost-hover-effect"><?php esc_html_e( 'Card hover effect', 'milepost-timeline' ); ?></label></th>
+						<th scope="row"><label for="historylanes-hover-effect"><?php esc_html_e( 'Card hover effect', 'historylanes' ); ?></label></th>
 						<td>
-							<?php milepost_select_field( 'hover_effect', $settings['hover_effect'], 'milepost-hover-effect' ); ?>
-							<p class="description"><?php esc_html_e( 'How a card reacts when a visitor hovers over it or tabs to its link. Movement is turned off for visitors who prefer reduced motion.', 'milepost-timeline' ); ?></p>
+							<?php historylanes_select_field( 'hover_effect', $settings['hover_effect'], 'historylanes-hover-effect' ); ?>
+							<p class="description"><?php esc_html_e( 'How a card reacts when a visitor hovers over it or tabs to its link. Movement is turned off for visitors who prefer reduced motion.', 'historylanes' ); ?></p>
 						</td>
 					</tr>
 				</table>
 
-				<h2><?php esc_html_e( 'Colors', 'milepost-timeline' ); ?></h2>
+				<h2><?php esc_html_e( 'Colors', 'historylanes' ); ?></h2>
 				<table class="form-table" role="presentation">
 					<tr>
-						<th scope="row"><?php esc_html_e( 'Theme colors', 'milepost-timeline' ); ?></th>
+						<th scope="row"><?php esc_html_e( 'Theme colors', 'historylanes' ); ?></th>
 						<td>
 							<label>
 								<input type="checkbox" name="<?php echo esc_attr( $name ); ?>[use_theme_colors]" value="1" <?php checked( $settings['use_theme_colors'] ); ?> />
-								<?php esc_html_e( 'Use my theme\'s accent color for the line, markers and links', 'milepost-timeline' ); ?>
+								<?php esc_html_e( 'Use my theme\'s accent color for the line, markers and links', 'historylanes' ); ?>
 							</label>
 							<p class="description">
 								<?php
 								if ( $accent ) {
 									printf(
 										/* translators: 1: colour name from the theme, 2: colour value */
-										esc_html__( 'Your theme\'s accent color: %1$s (%2$s). The icon color is picked automatically to stay readable on it.', 'milepost-timeline' ),
+										esc_html__( 'Your theme\'s accent color: %1$s (%2$s). The icon color is picked automatically to stay readable on it.', 'historylanes' ),
 										'<strong>' . esc_html( $accent['name'] ) . '</strong>',
 										'<code>' . esc_html( $accent['color'] ) . '</code>'
 									);
 								} else {
-									esc_html_e( 'Your theme doesn\'t define an accent color, so the colors below are used instead.', 'milepost-timeline' );
+									esc_html_e( 'Your theme doesn\'t define an accent color, so the colors below are used instead.', 'historylanes' );
 								}
 								?>
 							</p>
 						</td>
 					</tr>
 					<tr>
-						<th scope="row"><label for="milepost-line-color"><?php esc_html_e( 'Line color', 'milepost-timeline' ); ?></label></th>
-						<td><?php milepost_color_field( 'line_color', $settings['line_color'] ); ?></td>
+						<th scope="row"><label for="historylanes-line-color"><?php esc_html_e( 'Line color', 'historylanes' ); ?></label></th>
+						<td><?php historylanes_color_field( 'line_color', $settings['line_color'] ); ?></td>
 					</tr>
 					<tr>
-						<th scope="row"><label for="milepost-icon-bg-color"><?php esc_html_e( 'Marker color', 'milepost-timeline' ); ?></label></th>
-						<td><?php milepost_color_field( 'icon_bg_color', $settings['icon_bg_color'] ); ?></td>
+						<th scope="row"><label for="historylanes-icon-bg-color"><?php esc_html_e( 'Marker color', 'historylanes' ); ?></label></th>
+						<td><?php historylanes_color_field( 'icon_bg_color', $settings['icon_bg_color'] ); ?></td>
 					</tr>
 					<tr>
-						<th scope="row"><label for="milepost-icon-color"><?php esc_html_e( 'Icon color', 'milepost-timeline' ); ?></label></th>
-						<td><?php milepost_color_field( 'icon_color', $settings['icon_color'] ); ?></td>
+						<th scope="row"><label for="historylanes-icon-color"><?php esc_html_e( 'Icon color', 'historylanes' ); ?></label></th>
+						<td><?php historylanes_color_field( 'icon_color', $settings['icon_color'] ); ?></td>
 					</tr>
 					<tr>
-						<th scope="row"><label for="milepost-card-bg-color"><?php esc_html_e( 'Card background', 'milepost-timeline' ); ?></label></th>
+						<th scope="row"><label for="historylanes-card-bg-color"><?php esc_html_e( 'Card background', 'historylanes' ); ?></label></th>
 						<td>
-							<?php milepost_color_field( 'card_bg_color', $settings['card_bg_color'] ); ?>
-							<p class="description"><?php esc_html_e( 'Leave a color empty to use Milepost\'s built-in color. With theme colors on, the line, marker and icon colors are only used if your theme has no accent color.', 'milepost-timeline' ); ?></p>
+							<?php historylanes_color_field( 'card_bg_color', $settings['card_bg_color'] ); ?>
+							<p class="description"><?php esc_html_e( 'Leave a color empty to use Historylanes\'s built-in color. With theme colors on, the line, marker and icon colors are only used if your theme has no accent color.', 'historylanes' ); ?></p>
 						</td>
 					</tr>
 				</table>
@@ -451,34 +451,34 @@ function milepost_render_settings_page() {
 				<?php submit_button(); ?>
 			</form>
 
-			<aside class="milepost-settings__sidebar" aria-label="<?php esc_attr_e( 'About Milepost', 'milepost-timeline' ); ?>">
-				<div class="milepost-card milepost-card--brand">
-					<h2><?php esc_html_e( 'Built by CodeThem', 'milepost-timeline' ); ?></h2>
-					<p><?php esc_html_e( 'We build custom WordPress blocks, plugins and sites. Milepost is free, all of it, forever. It\'s how we show the kind of work we do.', 'milepost-timeline' ); ?></p>
-					<p><strong><?php esc_html_e( 'Need a custom block or plugin?', 'milepost-timeline' ); ?></strong></p>
+			<aside class="historylanes-settings__sidebar" aria-label="<?php esc_attr_e( 'About Historylanes', 'historylanes' ); ?>">
+				<div class="historylanes-card historylanes-card--brand">
+					<h2><?php esc_html_e( 'Built by CodeThem', 'historylanes' ); ?></h2>
+					<p><?php esc_html_e( 'We build custom WordPress blocks, plugins and sites. Historylanes is free, all of it, forever. It\'s how we show the kind of work we do.', 'historylanes' ); ?></p>
+					<p><strong><?php esc_html_e( 'Need a custom block or plugin?', 'historylanes' ); ?></strong></p>
 					<p>
-						<a class="button button-primary" href="<?php echo esc_url( milepost_codethem_url( '/contact-us/', 'hire-cta' ) ); ?>" target="_blank" rel="noopener">
-							<?php esc_html_e( 'Talk to CodeThem', 'milepost-timeline' ); ?>
+						<a class="button button-primary" href="<?php echo esc_url( historylanes_codethem_url( '/contact-us/', 'hire-cta' ) ); ?>" target="_blank" rel="noopener">
+							<?php esc_html_e( 'Talk to CodeThem', 'historylanes' ); ?>
 						</a>
 					</p>
-					<p><a href="<?php echo esc_url( milepost_codethem_url( '/', 'brand-link' ) ); ?>" target="_blank" rel="noopener">codethem.com</a></p>
+					<p><a href="<?php echo esc_url( historylanes_codethem_url( '/', 'brand-link' ) ); ?>" target="_blank" rel="noopener">codethem.com</a></p>
 				</div>
 
-				<div class="milepost-card">
-					<h2><?php esc_html_e( 'Enjoying Milepost?', 'milepost-timeline' ); ?></h2>
-					<p><?php esc_html_e( 'A short review on WordPress.org helps other people find it.', 'milepost-timeline' ); ?></p>
+				<div class="historylanes-card">
+					<h2><?php esc_html_e( 'Enjoying Historylanes?', 'historylanes' ); ?></h2>
+					<p><?php esc_html_e( 'A short review on WordPress.org helps other people find it.', 'historylanes' ); ?></p>
 					<p>
-						<a href="https://wordpress.org/support/plugin/milepost-timeline/reviews/#new-post" target="_blank" rel="noopener">
-							<?php esc_html_e( 'Leave a review', 'milepost-timeline' ); ?> &rarr;
+						<a href="https://wordpress.org/support/plugin/historylanes/reviews/#new-post" target="_blank" rel="noopener">
+							<?php esc_html_e( 'Leave a review', 'historylanes' ); ?> &rarr;
 						</a>
 					</p>
 				</div>
 
-				<div class="milepost-card">
-					<h2><?php esc_html_e( 'Help', 'milepost-timeline' ); ?></h2>
+				<div class="historylanes-card">
+					<h2><?php esc_html_e( 'Help', 'historylanes' ); ?></h2>
 					<ul>
-						<li><a href="<?php echo esc_url( milepost_codethem_url( '/milepost-timeline/', 'docs' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Guides and examples', 'milepost-timeline' ); ?></a></li>
-						<li><a href="https://wordpress.org/support/plugin/milepost-timeline/" target="_blank" rel="noopener"><?php esc_html_e( 'Support forum', 'milepost-timeline' ); ?></a></li>
+						<li><a href="<?php echo esc_url( historylanes_codethem_url( '/historylanes/', 'docs' ) ); ?>" target="_blank" rel="noopener"><?php esc_html_e( 'Guides and examples', 'historylanes' ); ?></a></li>
+						<li><a href="https://wordpress.org/support/plugin/historylanes/" target="_blank" rel="noopener"><?php esc_html_e( 'Support forum', 'historylanes' ); ?></a></li>
 					</ul>
 				</div>
 			</aside>

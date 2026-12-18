@@ -1,9 +1,9 @@
 {
   "$schema": "https://schemas.wp.org/trunk/block.json",
   "apiVersion": 3,
-  "name": "milepost/timeline",
+  "name": "historylanes/timeline",
   "version": "1.0.0",
-  "title": "Milepost Timeline",
+  "title": "Historylanes Timeline",
   "category": "design",
   "icon": "clock",
   "description": "Create a beautiful vertical or horizontal timeline. By CodeThem.com.",
@@ -13,7 +13,7 @@
     "history",
     "roadmap"
   ],
-  "textdomain": "milepost-timeline",
+  "textdomain": "historylanes",
   "attributes": {
     "orientation": {
       "type": "string",
@@ -54,8 +54,8 @@
     }
   },
   "providesContext": {
-    "milepost/lanes": "lanes",
-    "milepost/showLaneLabels": "showLaneLabels"
+    "historylanes/lanes": "lanes",
+    "historylanes/showLaneLabels": "showLaneLabels"
   },
   "supports": {
     "align": [

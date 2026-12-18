@@ -1,6 +1,6 @@
-/* Settings → Milepost Timeline: colour pickers. */
+/* Settings → Historylanes: colour pickers. */
 ( function ( $ ) {
 	$( function () {
-		$( '.milepost-settings .milepost-color' ).wpColorPicker();
+		$( '.historylanes-settings .historylanes-color' ).wpColorPicker();
 	} );
 } )( jQuery );

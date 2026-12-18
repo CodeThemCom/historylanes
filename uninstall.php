@@ -1,13 +1,13 @@
 <?php
 /**
- * Remove Milepost's settings when the plugin is deleted.
+ * Remove Historylanes's settings when the plugin is deleted.
  * Timelines in post content are left untouched.
  *
- * @package milepost-timeline
+ * @package historylanes
  */
 
 if ( ! defined( 'WP_UNINSTALL_PLUGIN' ) ) {
 	exit;
 }
 
-delete_option( 'milepost_settings' );
+delete_option( 'historylanes_settings' );
