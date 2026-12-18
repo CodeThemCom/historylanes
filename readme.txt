@@ -14,7 +14,7 @@ Mark every milestone. A free timeline block whose lanes can branch and merge, pl
 
 **Historylanes** adds a timeline block to the WordPress block editor. Build a company history, a product roadmap, a step-by-step process or a résumé without writing code or installing a page builder.
 
-Real stories aren't a straight line. Companies open offices and acquire other companies, products split into editions, two people's lives meet, and parallel projects come together at a launch. **Historylanes's lanes let the timeline branch and merge**, so you can show all of that in one timeline.
+Real stories aren't a straight line. Companies open offices and acquire other companies, products split into editions, two people's lives meet, and parallel projects come together at a launch. **In Historylanes, lanes let the timeline branch and merge**, so you can show all of that in one timeline.
 
 **Historylanes is free. All of it, forever.** There is no Pro version, no locked features, no upsell notices, no account to create and no "powered by" link added to your site.
 

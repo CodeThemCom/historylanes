@@ -1,6 +1,6 @@
 <?php
 /**
- * Remove Historylanes's settings when the plugin is deleted.
+ * Remove the Historylanes settings when the plugin is deleted.
  * Timelines in post content are left untouched.
  *
  * @package historylanes
